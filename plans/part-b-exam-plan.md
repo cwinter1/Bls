@@ -1,65 +1,29 @@
-# Plan: Part B exam tab in BLS Study
+# Part B exam tab (lessons 22-29)
 
-Status: DRAFT, waiting for answers to the open questions. Nothing in the artifact has changed.
+Exam: Sunday 13.12.2026, 17:00-22:00 (theory + practical: trauma and anamnesis).
 
-- Artifact: BLS Study, https://claude.ai/artifact/UfWR3CfWwFJ3vY29XBaeLg (checked at version 1796666324-22e1)
-- Source for scope: course syllabus, Part B, chapter 4 "השלמות חובשים", lessons 22-29
+## Built
+Tab "מבחן חלק ב" in the BLS Study artifact, code in `artifact/partb.js`
+(published as a second file of the artifact; index.html loads it).
 
-## Coverage today
+- Theory exam, up to 30 questions, spread across subjects, feedback at the end.
+- Per-subject quizzes, one question at a time, up to 10, pass at 80%, single answer only.
+- Practical checklists: anamnesis (slides 2-1), trauma XABCDE (slides 3-2).
+- Lesson list 22-29 with jumps to the chapter 4 infographic cards.
+- Progress is stored in the browser (localStorage), per device.
 
-"Chapter ד" means the infographic chapter פרק ד, built from slides 4-2 to 4-5, 4-7 and 4-8.
+## Sources
+- Chapter 4 question bank already in the page (slides 4-2, 4-3, 4-4, 4-5, 4-7, 4-8).
+- New questions from slides 2-1, 3-2, 3-5.
 
-| Lesson | Syllabus topic | In the page today | Gap |
-|---|---|---|---|
-| 22 | דלקת ריאות | not found | needs source |
-| 22 | תסחיף ריאתי | not found | needs source |
-| 22 | הפרעות קצב | chapter ד (4-2), also chapter ה (5-7) | none |
-| 22 | אנוריזמה אאורטלית | chapter ד (4-2) | none |
-| 22 | טמפונדה | slides 2-6, 3-3, 3-5 | gather into one card |
-| 23 | מצבי חירום בטניים | chapter ד (4-3) | none |
-| 23 | מחלות זיהומיות | chapter ד (4-4) | none |
-| 23 | החולה המיוחד | chapter ד (4-5) | none |
-| 24 | תרגולי ציר חולה | slides 2-1 | practice checklist |
-| 25 | תיעוד רפואי | chapter ד (4-8) | none |
-| 26 | תאונות צלילה | only non-slide quiz text (see below) | needs source |
-| 26, 28 | תרגולי טראומה | slides 3-x, skills chapter | practice checklist |
-| 27 | עירוי | chapter ד (4-7) | none |
-| 29 | מבחן עיוני + מעשי (טראומה, אנמנזה) | not built | exam modes |
+## Missing
+No slides found for pneumonia, pulmonary embolism, diving accidents
+(Drive and all repo branches). Probably lectures 4-1 and 4-6 (inferred from numbering).
 
-Slides 4-1 and 4-6 are not in this repo, and chapter ד says they were not available. By the
-numbering, they are probably the pneumonia / embolism and diving lectures. This is an inference.
+## Other change
+Chapter 6 topics and flashcard decks added on 07.12 are filtered out in index.html
+(not based on course slides). Data is still in the file; remove the two filter lines to restore.
 
-## Problem to fix: quiz topics P1-P6 ("ch 6")
-
-The topics added on 7.12 were not written from the course slides, and some include multi-select
-questions. At least one statement contradicts slide 4-7 as summarized in chapter ד:
-
-- P6 lists head injury (פגיעת ראש) as an indication for IV.
-- Chapter ד lists head injury without other injuries as a contraindication.
-
-Proposal: remove P1-P6 and rewrite from the slides. P1 and P2 were not re-read for this plan.
-
-## The new tab: "מבחן חלק ב"
-
-1. Overview: lessons 22-29, with progress per topic and an exam countdown.
-2. Study: one card per topic. Reuse chapter ד content instead of copying it by hand.
-3. Quizzes: one question at a time, single answer, 10 per topic, 8/10 to pass.
-4. Theory exam: all topics, newly written questions, scenario with vitals plus short definitions.
-5. Practical: anamnesis (patient) and trauma checklists.
-
-All content in Hebrew, from course slides only.
-
-## Order of work
-
-1. Add slides 4-1 to 4-8 to `slides/`.
-2. Back up the current artifact HTML to the repo.
-3. Add the tab shell and overview.
-4. Add study cards, then quizzes, one lesson at a time.
-5. Add the theory exam and practical checklists.
-6. Test at phone width, then publish to the same artifact link.
-
-## Open questions
-
-1. Can you attach slides 4-1 and 4-6 (ideally all of 4-1 to 4-8)?
-2. When is the Part B exam?
-3. OK to remove and rewrite P1-P6?
+## Not verified
+The published page has not been opened in a browser. Only partb.js was tested,
+against a stub page.
