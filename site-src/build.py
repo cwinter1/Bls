@@ -50,6 +50,8 @@ os.makedirs(out, exist_ok=True)
 open(os.path.join(out, "index.html"), "w", encoding="utf8").write(html)
 os.makedirs(os.path.join(out, "sim"), exist_ok=True)
 shutil.copy(os.path.join(here, "sim.html"), os.path.join(out, "sim", "index.html"))
+with open(os.path.join(here, "simbank.json"), encoding="utf8") as fh:
+    open(os.path.join(out, "sim", "bank.js"), "w", encoding="utf8").write("window.SIMBANK=" + fh.read() + ";")
 for f in ("style.css", "partb.js"):
     shutil.copy(os.path.join(here, f), out)
 print("built", out, len(html))
