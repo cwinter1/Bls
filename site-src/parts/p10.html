@@ -395,7 +395,14 @@
     var ok = B.partbBase && B.partbBase[4] && B.partbBase[5] && B.partbBase[4].length === 60 && B.partbBase[5].length === 60;
     var ids = {}; [4, 5].forEach(function (ch) { chPool(ch).forEach(function (q) { ids[q.id] = ch; }); });
     if (ok) [4, 5].forEach(function (ch) { B.partbBase[ch].forEach(function (id) { if (ids[id] !== ch) ok = false; }); });
-    if (!ok) { B.partbBase = { 4: sampleMix(chPool(4), 60).map(function (q) { return q.id; }), 5: sampleMix(chPool(5), 60).map(function (q) { return q.id; }) }; touchB(); }
+    var mustIds = function (ch) { return chPool(ch).filter(function (q) { var t = topicOf(q.id.charAt(0)); return t && t.must; }).map(function (q) { return q.id; }); };
+    [4, 5].forEach(function (ch) { if (ok) mustIds(ch).forEach(function (id) { if (B.partbBase[ch].indexOf(id) < 0) ok = false; }); });
+    var mk = function (ch) {
+      var must = mustIds(ch), have = {}; must.forEach(function (id) { have[id] = 1; });
+      var rest = sampleMix(chPool(ch).filter(function (q) { return !have[q.id]; }), 60 - must.length).map(function (q) { return q.id; });
+      return must.concat(rest);
+    };
+    if (!ok) { B.partbBase = { 4: mk(4), 5: mk(5) }; touchB(); }
     return B.partbBase;
   }
   function partbSeen() { var m = {}; (B.exams || []).forEach(function (e) { if (e.k === 'partb') (e.q || []).forEach(function (id) { m[id] = (m[id] || 0) + 1; }); }); return m; }
