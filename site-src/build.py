@@ -30,7 +30,7 @@ head = '''<!DOCTYPE html>
   </div>
 
   <section id="view-bls" lang="he" dir="rtl"><div id="bls-root"></div></section>
-  <section id="view-sim" hidden lang="he" dir="rtl"><div id="sim-host"></div></section>
+  <section id="view-sim" hidden lang="he" dir="rtl"><iframe id="sim-frame" title="סימולטור חובש" src="sim/" style="width:100%;height:calc(100vh - 150px);min-height:560px;border:0;border-radius:12px"></iframe><p style="text-align:center;margin:8px 0"><a href="sim/" target="_blank" rel="noopener" style="font-size:13px;color:inherit">פתח במסך מלא ↗</a></p></section>
 '''
 info = "".join(P("p%02d.html" % i) for i in range(1, 8))
 p8 = P("p08.html").split("\n")
@@ -42,18 +42,14 @@ rest = rest8 + P("p09.html")
 p10 = P("p10.html").split("\n")
 cut = next(i for i, l in enumerate(p10) if l.startswith("<script>window.IMG1="))
 rest += "\n".join(p10[:cut]) + "\n"
-p12 = P("p12.html")
-a = p12.index("</script>") + len("</script>")
-sim = p12[a:p12.index("</script>", a + 10) + len("</script>")]
-assert sim.startswith("<script>var SIMCSS") or sim.startswith("<script>"), sim[:60]
-html = head + info + rest + sim + "\n</body></html>\n"
+html = head + info + rest + "\n</body></html>\n"
 # site adaptations
-assert html.count(".sub{display:flex") == 1
-html = html.replace(".sub{display:flex", ".pic:empty{display:none}\\n.sub{display:flex")
 html = html.replace("ההתקדמות נשמרת רק במכשיר הזה. פתח את הדף ב-Claude כדי לשמור בין מכשירים.",
                     "ההתקדמות נשמרת רק במכשיר הזה.")
 os.makedirs(out, exist_ok=True)
 open(os.path.join(out, "index.html"), "w", encoding="utf8").write(html)
+os.makedirs(os.path.join(out, "sim"), exist_ok=True)
+shutil.copy(os.path.join(here, "sim.html"), os.path.join(out, "sim", "index.html"))
 for f in ("style.css", "partb.js"):
     shutil.copy(os.path.join(here, f), out)
 print("built", out, len(html))
