@@ -1,10 +1,9 @@
-# site-src (work in progress)
+# BLS Study — static site source
 
-Partial rebuild of the "BLS Study" artifact as a static site (target: `bls/` in cwinter1.github.io).
+Hand-transcribed from the "BLS Study" Claude artifact (Hebrew paramedic-course study page).
+Embedded images (table scans, simulator case pictures) are not included.
 
-- `partb.js` exact copy of the artifact file.
-- `style.css` base, study-tab and infographic styles. Tracker leftovers removed.
-- `parts/p01.html`, `p02.html` infographic HTML, artifact lines 395-800 only.
-
-Not done: artifact lines 801-5860 (rest of infographics, quiz data, app script), the simulator
-script (after line 5861), and the build/assemble step. Images (window.IMG1-3) are intentionally dropped.
+- `parts/p01..p12.html` — raw slices of the original document, in order (p11 dropped: image data only)
+- `style.css`, `partb.js` — styles and the "Part B" tab script
+- `build.py OUTDIR` — assembles `index.html` (+ copies css/js) into OUTDIR; the output goes to `bls/` in the pages repo
+- Progress is stored in localStorage only. The simulator is the one embedded in the original file.
