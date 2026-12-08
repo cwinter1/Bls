@@ -1,10 +1,10 @@
 """Build the new simulator page. Usage: python3 -I build_sim.py old.html newdir imgdir out.html
-newdir holds ch1.json..ch5.json."""
+newdir holds ch1.json..ch6.json (ch6 = Part B additions, fewer than 10 cases)."""
 import base64, json, sys
 
 old, newdir, imgdir, out = sys.argv[1:5]
 s = open(old, encoding='utf-8').read()
-data = [json.load(open('%s/ch%d.json' % (newdir, i), encoding='utf-8')) for i in range(1, 6)]
+data = [json.load(open('%s/ch%d.json' % (newdir, i), encoding='utf-8')) for i in range(1, 7)]
 
 def uri(pic):
     return 'data:image/jpeg;base64,' + base64.b64encode(open('%s/%s.jpg' % (imgdir, pic), 'rb').read()).decode()
@@ -43,5 +43,15 @@ s = swap(s, "S.fb={cls:cls,title:title};",
          "if(q.t==='multi'&&p<1){var got=S.sel.filter(function(i){return q.a.indexOf(i)>=0}).length;title+=' · '+got+' מתוך '+q.n+' נכונות'}\n S.fb={cls:cls,title:title};")
 s = swap(s, ".opt.sel{border-color:var(--ac)}",
          ".need{font-weight:700;color:var(--ac);margin:0 0 10px}\n.case.nopic{display:block}\n.opt.sel{border-color:var(--ac)}")
+# sixth chapter, and chapter length taken from the data
+s = swap(s, "window.IMG5||[]];", "window.IMG5||[],window.IMG6||[]];")
+s = swap(s, "mix45:{chs:[3,4],lab:'פרקים 4-5',n:'4-5'}", "mix45:{chs:[3,4,5],lab:'פרקים 4-6',n:'4-6'}")
+s = swap(s, "mixall:{chs:[0,1,2,3,4],lab:'כל הפרקים 1-5',n:'1-5'}", "mixall:{chs:[0,1,2,3,4,5],lab:'כל הפרקים 1-6',n:'1-6'}")
+s = swap(s, "ניהול צוות.'}\n];", "ניהול צוות.'},\n {n:6,t:'השלמה לחלק ב',s:'טמפונדה, אבי העורקים, דימום בדרכי העיכול, כליות ושתן, צהבת זיהומית, מוות בעריסה.'}\n];")
+s = swap(s, "function NQ(){return S.mix?40:30}", "function NQ(){return S.mix?40:DATA[S.ch].length*3}")
+s = swap(s, "(S.ci===9&&S.qi===2)", "(S.ci===DATA[S.ch].length-1&&S.qi===2)")
+s = swap(s, "else if(S.ci<9){", "else if(S.ci<DATA[S.ch].length-1){")
+s = swap(s, "' מתוך 10 · '", "' מתוך '+DATA[K.ch].length+' · '")
+s = swap(s, "בכל פרק 10 מקרים, 3 שאלות בכל מקרה, 30 שאלות וציון מתוך 100. התמונות לקוחות ממצגות הקורס.", "בפרקים 1-5 יש 10 מקרים בכל פרק, ובהשלמה לחלק ב 6 מקרים. 3 שאלות בכל מקרה וציון מתוך 100.")
 open(out, 'w', encoding='utf-8').write(s)
 print('written', len(s.encode()), 'bytes; pictures', sum(1 for v in imgs for x in v if x))
