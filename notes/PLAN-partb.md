@@ -67,3 +67,4 @@ Keep both schemes as study material: X-ABCDE (course book / slide 3-2) and S-S-A
 - 2026-12-15: groups 'resp' (28 questions, 2-5) and 'cardiac' (10 questions, 4-2) added on branch claude/partb-cardiac-respiratory (based on the abdominal/documentation branch). Verifier run before publish.
 - 2026-12-15: groups 'diving' (12, notes), 'lifestyle' (11, 5-5), 'monitor' (16, 5-7) on branch claude/partb-diving-lifestyle-monitor (stacked on PR #20). Diving: oxygen question only states what the notes say (high-concentration oxygen; no contraindication listed). 5-lead slide has a duplicate LL label typo, not used.
 - 2026-12-15: groups 'infectious' (18, 4-4) and 'abdtrauma' (16, 3-6) on branch claude/partb-infectious-abdominal-trauma (stacked on PR #21). Verifier next.
+- 2026-12-15: group 'cases' (16 q) from scenarios 19-35 (not 30; no unverified diagnoses beyond the slides) on branch claude/partb-case-questions, stacked on PR #22.
