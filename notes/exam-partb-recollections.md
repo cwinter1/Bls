@@ -10,7 +10,7 @@ Source: the student's memory, written 2026-12-15. Not course material. Use only 
 5. Blood pressure and age: the question asked about the relation between age and blood pressure, options rises / falls / does not change. Material (PALS 2020 table in 4-5): systolic rises with age.
 6. Meningitis in children: which age is most vulnerable. Found in slides-text/4-4 (line 308): mainly children, mainly aged 6-9 months.
 7. Diving accident: when NOT to give oxygen. Student's answer: decompression. Not verified from the material: the diving notes say only to give high-concentration oxygen; the statement that there is no contraindication is the transcriber's inference. Student recalls the correct answer as "there is no reason to withhold oxygen in a diving accident". The slides say only "give oxygen at high concentration"; the word "never" comes from the student's memory.
-8. Trauma scheme: the student says the exam uses S-S-ABCDE (chart "סכמת טיפול בטראומה גרסה 1.0"), not the book's X-ABCDE. Source is the student's photo of the chart; it is not in slides-text (3-2 shows only X) and is not yet transcribed into the repo. Not verified from the material.
+8. Trauma scheme: the student first said the exam used S-S-ABCDE (chart "סכמת טיפול בטראומה גרסה 1.0"), then corrected on 2026-12-15: S-S-ABCDE was not in the exam. Which scheme the exam used is not known. Do not write questions that depend on S-S-ABCDE or X-ABCDE being "the exam scheme".
 
 ## Topics the student does not remember being asked
 Dementia, peritoneum, digestive system, solid organs, urinary system, appendicitis. They are still in the course, so they still get questions, but with lower priority.

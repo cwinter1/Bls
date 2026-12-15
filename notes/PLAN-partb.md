@@ -50,5 +50,5 @@ Verifier agents run on every question before it enters partb.js; unsupported ite
 - Oxygen saturation threshold: 94% (2-1), 94-99% (1-10), 95% (photos).
 - Adult lung volume 6 L (text) vs 4 L (table) in diving.
 - CPR ratio in 1-9 is shown in RTL as "2:30"; confirm against the PDF.
-- S-S-ABCDE trauma scheme: only in the student's photo, not transcribed yet.
+- Trauma scheme: the student says S-S-ABCDE was NOT in the exam (corrected 2026-12-15). The chart photo is not transcribed; the course slides (3-2) show X-ABCDE. Which scheme the exam used is unknown.
 - "Never withhold oxygen in a diving accident": from the student's memory only.
