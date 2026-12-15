@@ -1,4 +1,4 @@
-# Plan: Part B retake (draft v1, to be checked by verifier agents)
+# Plan: Part B retake (v2, after check by three verifier agents: BLS, paramedic, nurse)
 
 Rules from the student:
 - Always update the repo first, then everything else.
@@ -6,31 +6,49 @@ Rules from the student:
 - One question per message when asking the student.
 - Order of work: plan, agent check, infographics, then questions.
 
+## Corrections to v1 after the agent check
+- Meningitis age is in 4-4 (line 308): mainly 6-9 months. v1 said "not found": wrong.
+- Child fever rules are in 4-5 (infant up to 3 months with temperature above 38 needs ER; fever with changed consciousness; febrile seizure). v1 said "not found": wrong.
+- Formula 70 + age x 2 is in notes/summary-sheet-chapter-2.md (low systolic BP threshold, age 1 to 11). Not a table of normal values.
+- ALS: 21 slide files mention ALS (v1 said 14). Pulse normal 60-100 and ALS threshold <50 or >150 are not a contradiction: 4-2 has middle zones (regular 50-60 or 100-150: judgment). The rule "any deterioration or threat to A-B-C: call ALS" is in 4-8, not 4-2.
+- Scenarios 30 and 35 are nearly identical (pulse 90). In 35 the pulse is irregular and BP is 90/50, so an irregular pulse of 90 alone is not a reason for ALS, but the full case may be.
+
 ## Step 0: Repo first
-Every new piece of material or decision goes into the repo (branch claude/partb-new-material) before it goes into any artifact or site. Open: the PR is not opened yet.
+Every new piece of material or decision goes into the repo (branch claude/partb-new-material) before any artifact or site. The PR is not opened yet.
 
-## Step 1: Plan check
-Three verifier agents (BLS, paramedic, nurse) read this plan and check it against the repo for gaps: missing topics, missing sources, risky assumptions.
+## Step 1: Infographics (before questions, as the student ordered)
+1. Medical terminology (prefixes, suffixes, location terms), from the photos already received.
+2. New material: diving accidents, vitals (pulse, respiration, pressure, saturation), ALS call criteria, child fever and meningitis, PALS 2020 pediatric vitals.
+3. Rule: no value without a source file. Where sources conflict, show the conflict, do not choose.
+4. Where: BLS Study artifact, cwinter1.github.io/bls, and the simulator. The heavy BLS Study artifact and the public simulator are touched only after the student agrees.
 
-## Step 2: Infographics (before questions)
-1. Medical terminology (prefixes, suffixes, location terms): from the photos already received.
-2. New material: diving accidents, vitals (pulse, respiration, pressure, saturation), ALS call criteria (4-2 and the other 13 decks), trauma scheme S-S-ABCDE.
-3. Where: BLS Study artifact, cwinter1.github.io/bls and the simulator. The two heavy/public artifacts are touched only after the student agrees.
-
-## Step 3: Questions
-- Each question has a source file and page in the explanation.
-- Cover every Part B topic: respiratory, cardiac, abdominal, infectious, special patient, children, nursing patient, diving, medical documentation, healthy lifestyle, monitor operation.
-- Include the student's recalled exam questions (see notes/exam-partb-recollections.md), written at exam level of detail.
-- Use scenarios 19-35 as cases, except scenario 30 (unclear).
-- Low-probability topics (dementia, peritoneum, digestive, solid organs, urinary, appendicitis) get questions too.
+## Step 2: Questions
+- Each question carries its source file in the explanation.
+- Topics and source files (from the paramedic and nurse agents):
+  - respiratory: 2-5, 1-4 (4-1 missing)
+  - cardiac: 2-6, 4-2, 1-5
+  - abdominal: 4-3 (peritoneum, urinary, hypovolemic shock), 3-6
+  - infectious: 4-4
+  - special patient, children, nursing patient, dementia: 4-5
+  - diving: notes/diving-accidents-4-6-from-photos.md (no slide)
+  - medical documentation: 4-8
+  - healthy lifestyle and nutrition: 5-5
+  - monitor operation: 5-7
+- Topics the agents say are missing from the plan and may belong to Part B (not confirmed): 4-7 (IV access and fluids), 5-6 (medications), 2-4 (diabetes, poisoning), 2-1 (anamnesis), and CPR/AED/airway/oxygen (1-7, 1-8, 1-9, 1-10, 3-10). partb.js today has only tamponade, anamnesis and trauma.
+- Student's recalled exam questions (notes/exam-partb-recollections.md) are written at exam level of detail, only with answers supported by the material.
+- Scenarios 19-35 are used as cases, except scenario 30.
+- Weights: the largest files (4-5, 2-5, 4-3, 4-8) get the most questions.
 - Edit only partb.js of the BLS Study artifact (edit_version with path).
 
-## Step 4: Verification
-Verifier agents run on every question; anything not found in the material is marked "not verified from the material" and is not used.
+## Step 3: Verification
+Verifier agents run on every question before it enters partb.js; unsupported items are marked "not verified from the material" and are not used.
 
-## Known gaps and conflicts (not resolved)
-- Missing slides 4-1 (pneumonia/PE treatment) and 4-6 text; diving lung-injury treatment may be missing.
-- Two pediatric vitals tables in 4-5.
-- Adult lung volume 6 L (text) vs 4 L (table) in the diving chapter.
-- Normal pulse 60-100, but the ALS threshold in 4-2 is <50 or >150.
-- The age of highest meningitis risk, the formula 70 + age x 2 and the child-fever question are not found in the material yet.
+## Open conflicts and gaps (not resolved, do not choose)
+- Missing slides 4-1 (pneumonia/PE treatment) and 4-6 text; diving has no slide.
+- Two pediatric vitals tables in 4-5 (generic vs PALS 2020). Questions use PALS 2020 only, with the source named.
+- Adult BP: 90-140/60-90 in notes vs "<120/80" in 4-5. No sentence in the material says BP rises with age; only the PALS child table shows a rise.
+- Oxygen saturation threshold: 94% (2-1), 94-99% (1-10), 95% (photos).
+- Adult lung volume 6 L (text) vs 4 L (table) in diving.
+- CPR ratio in 1-9 is shown in RTL as "2:30"; confirm against the PDF.
+- S-S-ABCDE trauma scheme: only in the student's photo, not transcribed yet.
+- "Never withhold oxygen in a diving accident": from the student's memory only.
