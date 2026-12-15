@@ -52,3 +52,6 @@ Verifier agents run on every question before it enters partb.js; unsupported ite
 - CPR ratio in 1-9 is shown in RTL as "2:30"; confirm against the PDF.
 - Trauma scheme: the student says S-S-ABCDE was NOT in the exam (corrected 2026-12-15). The chart photo is not transcribed; the course slides (3-2) show X-ABCDE. Which scheme the exam used is unknown.
 - "Never withhold oxygen in a diving accident": from the student's memory only.
+
+## Decision 2026-12-15 (student): trauma schemes
+Keep both schemes as study material: X-ABCDE (course book / slide 3-2) and S-S-ABCDE (chart "סכמת טיפול בטראומה גרסה 1.0"). Neither is claimed to be the exam scheme. S-S-ABCDE still needs transcribing from the chart photo; until then it is not used in questions.
