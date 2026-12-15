@@ -392,17 +392,25 @@
   function chPool(ch) { var pool = []; BD.topics.forEach(function (t) { if (t.ch === ch) pool = pool.concat(allQs(t)); }); return pool; }
   /* Part B base: 60 questions from chapter 4 and 60 from chapter 5, fixed once and stored. Each attempt takes the 15+15 least used in earlier Part B attempts. */
   function partbBase() {
-    var ok = B.partbBase && B.partbBase[4] && B.partbBase[5] && B.partbBase[4].length === 60 && B.partbBase[5].length === 60;
-    var ids = {}; [4, 5].forEach(function (ch) { chPool(ch).forEach(function (q) { ids[q.id] = ch; }); });
-    if (ok) [4, 5].forEach(function (ch) { B.partbBase[ch].forEach(function (id) { if (ids[id] !== ch) ok = false; }); });
+    var shape = B.partbBase && B.partbBase[4] && B.partbBase[5] && B.partbBase[4].length === 60 && B.partbBase[5].length === 60;
     var mustIds = function (ch) { return chPool(ch).filter(function (q) { var t = topicOf(q.id.charAt(0)); return t && t.must; }).map(function (q) { return q.id; }); };
-    [4, 5].forEach(function (ch) { if (ok) mustIds(ch).forEach(function (id) { if (B.partbBase[ch].indexOf(id) < 0) ok = false; }); });
     var mk = function (ch) {
       var must = mustIds(ch), have = {}; must.forEach(function (id) { have[id] = 1; });
       var rest = sampleMix(chPool(ch).filter(function (q) { return !have[q.id]; }), 60 - must.length).map(function (q) { return q.id; });
       return must.concat(rest);
     };
-    if (!ok) { B.partbBase = { 4: mk(4), 5: mk(5) }; touchB(); }
+    if (!shape) { B.partbBase = { 4: mk(4), 5: mk(5) }; touchB(); return B.partbBase; }
+    /* Repair in place: a question that left the bank (or moved chapter) is replaced by one new question; the other base questions and their history stay. */
+    var changed = false;
+    [4, 5].forEach(function (ch) {
+      var inPool = {}; chPool(ch).forEach(function (q) { inPool[q.id] = 1; });
+      var seen = {}, keep = B.partbBase[ch].filter(function (id) { if (!inPool[id] || seen[id]) return false; seen[id] = 1; return true; });
+      var must = mustIds(ch);
+      must.forEach(function (id) { if (!seen[id]) { var i = keep.length - 1; while (i >= 0 && must.indexOf(keep[i]) >= 0) i--; if (i >= 0) { delete seen[keep[i]]; keep.splice(i, 1); } keep.push(id); seen[id] = 1; } });
+      if (keep.length < 60) { sampleMix(chPool(ch).filter(function (q) { return !seen[q.id]; }), 60 - keep.length).forEach(function (q) { keep.push(q.id); }); }
+      if (keep.length !== B.partbBase[ch].length || keep.some(function (id, i) { return id !== B.partbBase[ch][i]; })) { B.partbBase[ch] = keep; changed = true; }
+    });
+    if (changed) touchB();
     return B.partbBase;
   }
   function partbSeen() { var m = {}; (B.exams || []).forEach(function (e) { if (e.k === 'partb') (e.q || []).forEach(function (id) { m[id] = (m[id] || 0) + 1; }); }); return m; }
