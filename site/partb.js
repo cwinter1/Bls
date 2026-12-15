@@ -10,8 +10,10 @@
   if (!tabs || !simSection) return;
 
   /* ---------- extra questions: first option is the correct one, order is shuffled on screen ---------- */
+  /* Questions removed after the duplicate review (notes/dedupe/final-decisions.json). Ids are position-based, so removed questions stay in the source and are filtered here to keep every other id stable. */
+  var DROP = {'pb-a0': 1, 'pb-a3': 1, 'pb-a4': 1, 'pb-a8': 1, 'pb-at1': 1, 'pb-at10': 1, 'pb-at14': 1, 'pb-at2': 1, 'pb-at3': 1, 'pb-at8': 1, 'pb-b0': 1, 'pb-b1': 1, 'pb-b10': 1, 'pb-b12': 1, 'pb-b13': 1, 'pb-b14': 1, 'pb-b15': 1, 'pb-b16': 1, 'pb-b19': 1, 'pb-b2': 1, 'pb-b20': 1, 'pb-b3': 1, 'pb-b5': 1, 'pb-b8': 1, 'pb-c1': 1, 'pb-c11': 1, 'pb-c12': 1, 'pb-c2': 1, 'pb-c20': 1, 'pb-c211': 1, 'pb-c212': 1, 'pb-c213': 1, 'pb-c215': 1, 'pb-c217': 1, 'pb-c23': 1, 'pb-c25': 1, 'pb-c3': 1, 'pb-c5': 1, 'pb-c8': 1, 'pb-c9': 1, 'pb-d0': 1, 'pb-d1': 1, 'pb-d10': 1, 'pb-d12': 1, 'pb-d13': 1, 'pb-d15': 1, 'pb-d16': 1, 'pb-d17': 1, 'pb-d18': 1, 'pb-d19': 1, 'pb-d3': 1, 'pb-d5': 1, 'pb-d6': 1, 'pb-d7': 1, 'pb-d8': 1, 'pb-d9': 1, 'pb-if0': 1, 'pb-if10': 1, 'pb-if17': 1, 'pb-if2': 1, 'pb-if3': 1, 'pb-if7': 1, 'pb-if9': 1, 'pb-lf0': 1, 'pb-lf1': 1, 'pb-lf2': 1, 'pb-lf3': 1, 'pb-lf4': 1, 'pb-lf5': 1, 'pb-lf6': 1, 'pb-lf7': 1, 'pb-lf8': 1, 'pb-lf9': 1, 'pb-mo1': 1, 'pb-mo10': 1, 'pb-mo11': 1, 'pb-mo12': 1, 'pb-mo13': 1, 'pb-mo14': 1, 'pb-mo15': 1, 'pb-mo2': 1, 'pb-mo3': 1, 'pb-mo6': 1, 'pb-mo7': 1, 'pb-mo8': 1, 'pb-n0': 1, 'pb-n11': 1, 'pb-n15': 1, 'pb-n20': 1, 'pb-n21': 1, 'pb-n3': 1, 'pb-n4': 1, 'pb-n6': 1, 'pb-n8': 1, 'pb-n9': 1, 'pb-r0': 1, 'pb-r1': 1, 'pb-s0': 1, 'pb-s10': 1, 'pb-s14': 1, 'pb-s15': 1, 'pb-s16': 1, 'pb-s20': 1, 'pb-s21': 1, 'pb-s22': 1, 'pb-s24': 1, 'pb-s3': 1, 'pb-s4': 1, 'pb-s5': 1, 'pb-s7': 1, 'pb-s9': 1, 'pb-t0': 1, 'pb-v0': 1, 'pb-v10': 1, 'pb-v11': 1};
   function mk(prefix, list) {
-    return list.map(function (x, i) { return { id: 'pb-' + prefix + i, q: x[0], o: x.slice(1, 5), a: 0, e: x[5] }; });
+    return list.map(function (x, i) { return { id: 'pb-' + prefix + i, q: x[0], o: x.slice(1, 5), a: 0, e: x[5] }; }).filter(function (x) { return !DROP[x.id]; });
   }
   var EXTRA = [
     { id: 'tamp', title: 'טמפונדה לבבית', src: 'מצגת 3-5', qs: mk('t', [

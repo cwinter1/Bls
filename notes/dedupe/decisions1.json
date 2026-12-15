@@ -1,0 +1,128 @@
+[
+ {
+  "new_id": "pb-b0",
+  "decision": "DELETE_NEW",
+  "old_id": "B5a",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b1",
+  "decision": "DELETE_NEW",
+  "old_id": "B5b",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b2",
+  "decision": "DELETE_NEW",
+  "old_id": "B5c",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b3",
+  "decision": "DELETE_NEW",
+  "old_id": "B5d",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b5",
+  "decision": "DELETE_NEW",
+  "old_id": "B1d",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b8",
+  "decision": "DELETE_NEW",
+  "old_id": "B2e",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b9",
+  "decision": "KEEP_BOTH",
+  "old_id": "B2b",
+  "reason": "החדשה בודקת את תכונת הצפק (סטרילי ורגיש) והישנה את תוצאת החדירה (זיהום), היבטים שונים (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b10",
+  "decision": "DELETE_NEW",
+  "old_id": "B10a",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b12",
+  "decision": "DELETE_NEW",
+  "old_id": "B7b",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b13",
+  "decision": "DELETE_NEW",
+  "old_id": "B7d",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b14",
+  "decision": "DELETE_NEW",
+  "old_id": "B8a",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b15",
+  "decision": "DELETE_NEW",
+  "old_id": "B9e",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b16",
+  "decision": "DELETE_NEW",
+  "old_id": "B9d",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b19",
+  "decision": "DELETE_NEW",
+  "old_id": "B10c",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-b20",
+  "decision": "DELETE_NEW",
+  "old_id": "B6c",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/4-3-abdominal-emergencies.txt)."
+ },
+ {
+  "new_id": "pb-at1",
+  "decision": "DELETE_NEW",
+  "old_id": "m2d",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/3-6-abdominal-injuries.txt)."
+ },
+ {
+  "new_id": "pb-at2",
+  "decision": "DELETE_NEW",
+  "old_id": "m2a",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/3-6-abdominal-injuries.txt)."
+ },
+ {
+  "new_id": "pb-at3",
+  "decision": "DELETE_NEW",
+  "old_id": "m2b",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/3-6-abdominal-injuries.txt)."
+ },
+ {
+  "new_id": "pb-at8",
+  "decision": "DELETE_NEW",
+  "old_id": "m2c",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/3-6-abdominal-injuries.txt)."
+ },
+ {
+  "new_id": "pb-at10",
+  "decision": "DELETE_NEW",
+  "old_id": "m3a",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/3-6-abdominal-injuries.txt)."
+ },
+ {
+  "new_id": "pb-at14",
+  "decision": "DELETE_NEW",
+  "old_id": "m3f",
+  "reason": "הישנה כבר מכסה אותו עובדה והחלטה בדיוק, והמקור תואם ללא סתירה (slides-text/3-6-abdominal-injuries.txt)."
+ }
+]

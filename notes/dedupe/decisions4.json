@@ -1,0 +1,194 @@
+[
+ {
+  "new_id": "pb-a0",
+  "decision": "DELETE_NEW",
+  "old_id": "a4c",
+  "reason": "אותה עובדה ותשובה (לפחות 94%), הישן כבר מכסה; slides-text/2-1-anamnesis-and-patient-approach.txt"
+ },
+ {
+  "new_id": "pb-a2",
+  "decision": "KEEP_BOTH",
+  "old_id": "a8b",
+  "reason": "החדש בודק יישום הסף על מחוסר הכרה (5 בדקה) והישן מנוסח בעמימות לגבי 'מחוסר הכרה בלבד'; slides-text/2-1-anamnesis-and-patient-approach.txt שורות 316-319"
+ },
+ {
+  "new_id": "pb-a3",
+  "decision": "DELETE_NEW",
+  "old_id": "a5d",
+  "reason": "אותה עובדה: בלי סטטוסקופ בודקים סיסטולי בלבד; slides-text/2-1-anamnesis-and-patient-approach.txt"
+ },
+ {
+  "new_id": "pb-a4",
+  "decision": "DELETE_NEW",
+  "old_id": "a6a",
+  "reason": "אותה עובדה: עור דביק וקריר מעיד על הלם; slides-text/2-1-anamnesis-and-patient-approach.txt"
+ },
+ {
+  "new_id": "pb-a8",
+  "decision": "DELETE_NEW",
+  "old_id": "a3b",
+  "reason": "אותה מלכודת (קיבעון לסיבת ההזנקה); slides-text/2-1-anamnesis-and-patient-approach.txt שורה 127"
+ },
+ {
+  "new_id": "pb-n0",
+  "decision": "DELETE_NEW",
+  "old_id": "r1a",
+  "reason": "אותו סימן מרכזי של מצוקה נשימתית; slides-text/2-5-respiratory-emergencies.txt שורה 37"
+ },
+ {
+  "new_id": "pb-n3",
+  "decision": "DELETE_NEW",
+  "old_id": "r2a",
+  "reason": "אותה תשובה (הארכת נשיפה וצפצופים); slides-text/2-5-respiratory-emergencies.txt"
+ },
+ {
+  "new_id": "pb-n4",
+  "decision": "DELETE_NEW",
+  "old_id": "r2b",
+  "reason": "אותה החלטה: אין להניח שהמצב השתפר; slides-text/2-5-respiratory-emergencies.txt שורות 104-105"
+ },
+ {
+  "new_id": "pb-n6",
+  "decision": "DELETE_NEW",
+  "old_id": "r2c",
+  "reason": "אותה הגדרה, הישן נכון; slides-text/2-5-respiratory-emergencies.txt שורות 117-119"
+ },
+ {
+  "new_id": "pb-n8",
+  "decision": "DELETE_NEW",
+  "old_id": "r3a",
+  "reason": "אותה עובדה (אמפיזמה וברונכיטיס כרונית); slides-text/2-5-respiratory-emergencies.txt"
+ },
+ {
+  "new_id": "pb-n9",
+  "decision": "REPLACE_OLD",
+  "old_id": "r3c",
+  "reason": "החדש מלא יותר: המצגת מונה עישון וזיהום אוויר והישן רק עישון; slides-text/2-5-respiratory-emergencies.txt שורות 146-147"
+ },
+ {
+  "new_id": "pb-n11",
+  "decision": "DELETE_NEW",
+  "old_id": "r4a",
+  "reason": "אותה הגדרה של אנאפילקסיס; slides-text/2-5-respiratory-emergencies.txt שורה 190"
+ },
+ {
+  "new_id": "pb-n15",
+  "decision": "DELETE_NEW",
+  "old_id": "r5a",
+  "reason": "אותו מינון (0.3 מ״ג למבוגר); slides-text/2-5-respiratory-emergencies.txt שורה 505"
+ },
+ {
+  "new_id": "pb-n18",
+  "decision": "KEEP_BOTH",
+  "old_id": "r6a",
+  "reason": "החדש על כתף במבוגר והישן על ירך בילד מתחת ל-10, תשובות שונות; slides-text/2-5-respiratory-emergencies.txt שורות 378, 435-436"
+ },
+ {
+  "new_id": "pb-n20",
+  "decision": "DELETE_NEW",
+  "old_id": "r6c",
+  "reason": "אותו זמן המתנה לאפיפן (כ-10 שניות); slides-text/2-5-respiratory-emergencies.txt שורה 449"
+ },
+ {
+  "new_id": "pb-n21",
+  "decision": "DELETE_NEW",
+  "old_id": "r5c",
+  "reason": "אותה עובדה: מנה נוספת לאחר 5-10 דקות ללא שיפור; slides-text/2-5-respiratory-emergencies.txt שורה 397"
+ },
+ {
+  "new_id": "pb-c1",
+  "decision": "REPLACE_OLD",
+  "old_id": "A1a",
+  "reason": "החדש כולל את החריגה של VF שחסרה בישן, לפי slides-text/4-2-cardiac-emergencies.txt שורות 34-35"
+ },
+ {
+  "new_id": "pb-c2",
+  "decision": "DELETE_NEW",
+  "old_id": "A1b",
+  "reason": "אותה עובדה: ב-VF מבצעים עיסויים, הנשמות ו-AED; slides-text/4-2-cardiac-emergencies.txt שורות 34-35"
+ },
+ {
+  "new_id": "pb-c3",
+  "decision": "DELETE_NEW",
+  "old_id": "A1c",
+  "reason": "אותה עובדה: אבחנה וטיפול בדרג ALS בלבד; slides-text/4-2-cardiac-emergencies.txt שורה 40"
+ },
+ {
+  "new_id": "pb-c5",
+  "decision": "DELETE_NEW",
+  "old_id": "A2c",
+  "reason": "אותו כלל לדופק לא סדיר מתחת ל-60 או מעל 100; slides-text/4-2-cardiac-emergencies.txt שורה 51"
+ },
+ {
+  "new_id": "pb-c8",
+  "decision": "DELETE_NEW",
+  "old_id": "A3b",
+  "reason": "אותה דוגמה והרעיון (תוצאה ולא בעיה), הישן ספציפי יותר; slides-text/4-2-cardiac-emergencies.txt שורות 63-66"
+ },
+ {
+  "new_id": "pb-c9",
+  "decision": "REPLACE_OLD",
+  "old_id": "A4a",
+  "reason": "החדש מציג את שלושת הגורמים יחד והישן רק אחד; slides-text/4-2-cardiac-emergencies.txt שורות 78-80"
+ },
+ {
+  "new_id": "pb-c11",
+  "decision": "DELETE_NEW",
+  "old_id": "A5b",
+  "reason": "אותה עובדה על לחץ נפשי וחרדה; slides-text/4-2-cardiac-emergencies.txt שורה 92"
+ },
+ {
+  "new_id": "pb-c12",
+  "decision": "DELETE_NEW",
+  "old_id": "A5c",
+  "reason": "אותה עובדה: אין לחובש כלים לאבחון מקור כאב בחזה; slides-text/4-2-cardiac-emergencies.txt שורה 101"
+ },
+ {
+  "new_id": "pb-c20",
+  "decision": "DELETE_NEW",
+  "old_id": "h3c",
+  "reason": "אותה עובדה על הצרות העורקים הכליליים ותעוקת חזה; slides-text/2-6-cardiac-emergencies.txt שורות 97-98"
+ },
+ {
+  "new_id": "pb-c23",
+  "decision": "DELETE_NEW",
+  "old_id": "h2a",
+  "reason": "אותה הגדרה של פלאק; slides-text/2-6-cardiac-emergencies.txt שורה 70"
+ },
+ {
+  "new_id": "pb-c25",
+  "decision": "DELETE_NEW",
+  "old_id": "h1a",
+  "reason": "אותה עובדה: לא כל כאב בחזה הוא לבבי; slides-text/2-6-cardiac-emergencies.txt שורה 37"
+ },
+ {
+  "new_id": "pb-c211",
+  "decision": "DELETE_NEW",
+  "old_id": "h5a",
+  "reason": "אותה החלטה (להגדיר ACS); slides-text/2-6-cardiac-emergencies.txt שורות 219-221"
+ },
+ {
+  "new_id": "pb-c212",
+  "decision": "DELETE_NEW",
+  "old_id": "h5b",
+  "reason": "אותה עובדה: הסכנה העיקרית היא VF; slides-text/2-6-cardiac-emergencies.txt שורה 227"
+ },
+ {
+  "new_id": "pb-c213",
+  "decision": "DELETE_NEW",
+  "old_id": "h6a",
+  "reason": "אותו מינון אספירין (300 מ״ג בלעיסה); slides-text/2-6-cardiac-emergencies.txt שורה 259"
+ },
+ {
+  "new_id": "pb-c215",
+  "decision": "DELETE_NEW",
+  "old_id": "h6d",
+  "reason": "אותה החלטה: התייעצות עם המוקד הרפואי; slides-text/2-6-cardiac-emergencies.txt"
+ },
+ {
+  "new_id": "pb-c217",
+  "decision": "DELETE_NEW",
+  "old_id": "h7a",
+  "reason": "אותה עובדה (אי ספיקת לב שמאל); h7c שואלת על גורם לבצקת ריאות ולכן שונה; slides-text/2-6-cardiac-emergencies.txt שורות 283-289"
+ }
+]

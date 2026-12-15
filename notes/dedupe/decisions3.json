@@ -1,0 +1,182 @@
+[
+ {
+  "new_id": "pb-lf0",
+  "decision": "DELETE_NEW",
+  "old_id": "K1a",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-5-prevention-and-healthy-lifestyle.txt."
+ },
+ {
+  "new_id": "pb-lf1",
+  "decision": "DELETE_NEW",
+  "old_id": "K1c",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-5-prevention-and-healthy-lifestyle.txt."
+ },
+ {
+  "new_id": "pb-lf2",
+  "decision": "DELETE_NEW",
+  "old_id": "K1d",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-5-prevention-and-healthy-lifestyle.txt."
+ },
+ {
+  "new_id": "pb-lf3",
+  "decision": "DELETE_NEW",
+  "old_id": "K1e",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-5-prevention-and-healthy-lifestyle.txt."
+ },
+ {
+  "new_id": "pb-lf4",
+  "decision": "DELETE_NEW",
+  "old_id": "K2a",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-5-prevention-and-healthy-lifestyle.txt."
+ },
+ {
+  "new_id": "pb-lf5",
+  "decision": "DELETE_NEW",
+  "old_id": "K2b",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-5-prevention-and-healthy-lifestyle.txt."
+ },
+ {
+  "new_id": "pb-lf6",
+  "decision": "DELETE_NEW",
+  "old_id": "K2c",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-5-prevention-and-healthy-lifestyle.txt."
+ },
+ {
+  "new_id": "pb-lf7",
+  "decision": "DELETE_NEW",
+  "old_id": "K2d",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-5-prevention-and-healthy-lifestyle.txt."
+ },
+ {
+  "new_id": "pb-lf8",
+  "decision": "DELETE_NEW",
+  "old_id": "K2e",
+  "reason": "אותה עובדה (עד שעתיים מסך), K2a עוסק בפעילות גופנית; slides-text/5-5-prevention-and-healthy-lifestyle.txt."
+ },
+ {
+  "new_id": "pb-lf9",
+  "decision": "DELETE_NEW",
+  "old_id": "K2f",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-5-prevention-and-healthy-lifestyle.txt."
+ },
+ {
+  "new_id": "pb-mo1",
+  "decision": "DELETE_NEW",
+  "old_id": "M1f",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-7-monitor-operation.txt."
+ },
+ {
+  "new_id": "pb-mo2",
+  "decision": "DELETE_NEW",
+  "old_id": "M1g",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-7-monitor-operation.txt."
+ },
+ {
+  "new_id": "pb-mo3",
+  "decision": "DELETE_NEW",
+  "old_id": "M1i",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-7-monitor-operation.txt."
+ },
+ {
+  "new_id": "pb-mo6",
+  "decision": "DELETE_NEW",
+  "old_id": "M2d",
+  "reason": "אותה עובדה (RA כף יד ימין) כבר קיימת, LA בשאלה נפרדת M2e; slides-text/5-7-monitor-operation.txt."
+ },
+ {
+  "new_id": "pb-mo7",
+  "decision": "DELETE_NEW",
+  "old_id": "M2f",
+  "reason": "אותה עובדה (LL) כבר קיימת, RL בשאלה נפרדת M2h; slides-text/5-7-monitor-operation.txt."
+ },
+ {
+  "new_id": "pb-mo8",
+  "decision": "DELETE_NEW",
+  "old_id": "M2g",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-7-monitor-operation.txt."
+ },
+ {
+  "new_id": "pb-mo10",
+  "decision": "DELETE_NEW",
+  "old_id": "M2l",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-7-monitor-operation.txt."
+ },
+ {
+  "new_id": "pb-mo11",
+  "decision": "DELETE_NEW",
+  "old_id": "M2m",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-7-monitor-operation.txt."
+ },
+ {
+  "new_id": "pb-mo12",
+  "decision": "DELETE_NEW",
+  "old_id": "M3d",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-7-monitor-operation.txt."
+ },
+ {
+  "new_id": "pb-mo13",
+  "decision": "DELETE_NEW",
+  "old_id": "M3g",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-7-monitor-operation.txt."
+ },
+ {
+  "new_id": "pb-mo14",
+  "decision": "DELETE_NEW",
+  "old_id": "M3k",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-7-monitor-operation.txt."
+ },
+ {
+  "new_id": "pb-mo15",
+  "decision": "DELETE_NEW",
+  "old_id": "M3i",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/5-7-monitor-operation.txt."
+ },
+ {
+  "new_id": "pb-if0",
+  "decision": "DELETE_NEW",
+  "old_id": "C1b",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/4-4-infectious-diseases.txt."
+ },
+ {
+  "new_id": "pb-if2",
+  "decision": "DELETE_NEW",
+  "old_id": "C2b",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/4-4-infectious-diseases.txt."
+ },
+ {
+  "new_id": "pb-if3",
+  "decision": "DELETE_NEW",
+  "old_id": "C2c",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/4-4-infectious-diseases.txt."
+ },
+ {
+  "new_id": "pb-if7",
+  "decision": "DELETE_NEW",
+  "old_id": "C4d",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/4-4-infectious-diseases.txt."
+ },
+ {
+  "new_id": "pb-if9",
+  "decision": "DELETE_NEW",
+  "old_id": "C5a",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/4-4-infectious-diseases.txt."
+ },
+ {
+  "new_id": "pb-if10",
+  "decision": "DELETE_NEW",
+  "old_id": "C5f",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/4-4-infectious-diseases.txt."
+ },
+ {
+  "new_id": "pb-if17",
+  "decision": "DELETE_NEW",
+  "old_id": "C6c",
+  "reason": "השאלה הישנה כבר מכסה את אותה עובדה והחלטה ואין בחדשה תוספת; slides-text/4-4-infectious-diseases.txt."
+ },
+ {
+  "new_id": "pb-cs16",
+  "decision": "KEEP_BOTH",
+  "old_id": "q1a",
+  "reason": "החדש משלב קצב 100-120 ויחס 30:2 בתרחישי מטפל יחיד (מצגת 1-7) והישן שואל רק יחס בצוות (1-8); slides-text/1-7-cpr-adult-single-rescuer.txt."
+ }
+]

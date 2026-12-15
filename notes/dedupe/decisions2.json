@@ -1,0 +1,230 @@
+[
+ {
+  "new_id": "pb-t0",
+  "decision": "DELETE_NEW",
+  "old_id": "e4c",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-r0",
+  "decision": "DELETE_NEW",
+  "old_id": "t5b",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-r1",
+  "decision": "DELETE_NEW",
+  "old_id": "t5c",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-r2",
+  "decision": "KEEP_BOTH",
+  "old_id": "a8b",
+  "reason": "שאלה על טראומה (מתחת ל-10 או מעל 20) שונה מהישנה (פחות מ-6 לדקה) לפי slides-text/3-2-trauma-approach-stages.txt."
+ },
+ {
+  "new_id": "pb-v0",
+  "decision": "DELETE_NEW",
+  "old_id": "a5a",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-v5",
+  "decision": "DELETE_NEW",
+  "old_id": "A2a",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-v10",
+  "decision": "DELETE_NEW",
+  "old_id": "D5b",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-v11",
+  "decision": "DELETE_NEW",
+  "old_id": "D3c",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-d0",
+  "decision": "DELETE_NEW",
+  "old_id": "F1h",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-d1",
+  "decision": "DELETE_NEW",
+  "old_id": "F1d",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-d3",
+  "decision": "DELETE_NEW",
+  "old_id": "F1f",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-d5",
+  "decision": "REPLACE_OLD",
+  "old_id": "F3b",
+  "reason": "התשובה החדשה מלאה יותר מהישנה ותואמת את המקור, slides-text/4-8*.txt."
+ },
+ {
+  "new_id": "pb-d6",
+  "decision": "REPLACE_OLD",
+  "old_id": "F3c",
+  "reason": "התשובה החדשה מלאה יותר מהישנה ותואמת את המקור, slides-text/4-8*.txt."
+ },
+ {
+  "new_id": "pb-d7",
+  "decision": "DELETE_NEW",
+  "old_id": "F4a",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-d8",
+  "decision": "DELETE_NEW",
+  "old_id": "F4d",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-d9",
+  "decision": "DELETE_NEW",
+  "old_id": "F4e",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-d10",
+  "decision": "DELETE_NEW",
+  "old_id": "F4f",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-d12",
+  "decision": "DELETE_NEW",
+  "old_id": "F4h",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-d13",
+  "decision": "DELETE_NEW",
+  "old_id": "F4i",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-d15",
+  "decision": "REPLACE_OLD",
+  "old_id": "F5c",
+  "reason": "התשובה החדשה מלאה יותר מהישנה ותואמת את המקור, slides-text/4-8*.txt."
+ },
+ {
+  "new_id": "pb-d16",
+  "decision": "DELETE_NEW",
+  "old_id": "F5e",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-d17",
+  "decision": "REPLACE_OLD",
+  "old_id": "F5l",
+  "reason": "התשובה החדשה מלאה יותר מהישנה ותואמת את המקור, slides-text/4-8*.txt."
+ },
+ {
+  "new_id": "pb-d18",
+  "decision": "DELETE_NEW",
+  "old_id": "F5g",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-d19",
+  "decision": "DELETE_NEW",
+  "old_id": "F5h",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-s0",
+  "decision": "DELETE_NEW",
+  "old_id": "D1a",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-s3",
+  "decision": "DELETE_NEW",
+  "old_id": "D2c",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-s4",
+  "decision": "REPLACE_OLD",
+  "old_id": "D2e",
+  "reason": "התשובה החדשה מלאה יותר מהישנה ותואמת את המקור, slides-text/4-5*.txt."
+ },
+ {
+  "new_id": "pb-s5",
+  "decision": "DELETE_NEW",
+  "old_id": "D3b",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-s7",
+  "decision": "DELETE_NEW",
+  "old_id": "k1a",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-s9",
+  "decision": "DELETE_NEW",
+  "old_id": "D6b",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-s10",
+  "decision": "DELETE_NEW",
+  "old_id": "D6a",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-s14",
+  "decision": "DELETE_NEW",
+  "old_id": "D7d",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-s15",
+  "decision": "DELETE_NEW",
+  "old_id": "D7f",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-s16",
+  "decision": "DELETE_NEW",
+  "old_id": "D7e",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-s20",
+  "decision": "REPLACE_OLD",
+  "old_id": "D7h",
+  "reason": "התשובה החדשה מלאה יותר מהישנה ותואמת את המקור, slides-text/4-5*.txt."
+ },
+ {
+  "new_id": "pb-s21",
+  "decision": "REPLACE_OLD",
+  "old_id": "D7i",
+  "reason": "התשובה החדשה מלאה יותר מהישנה ותואמת את המקור, slides-text/4-5*.txt."
+ },
+ {
+  "new_id": "pb-s22",
+  "decision": "DELETE_NEW",
+  "old_id": "D8c",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ },
+ {
+  "new_id": "pb-s24",
+  "decision": "DELETE_NEW",
+  "old_id": "D8a",
+  "reason": "אותה עובדה ואותה החלטה כבר מכוסות בשאלה הישנה, לפי slides-text מצגות 4-2/4-5/4-8/3-2."
+ }
+]
