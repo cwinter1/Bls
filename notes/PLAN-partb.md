@@ -55,3 +55,7 @@ Verifier agents run on every question before it enters partb.js; unsupported ite
 
 ## Decision 2026-12-15 (student): trauma schemes
 Keep both schemes as study material: X-ABCDE (course book / slide 3-2) and S-S-ABCDE (chart "סכמת טיפול בטראומה גרסה 1.0"). Neither is claimed to be the exam scheme. S-S-ABCDE still needs transcribing from the chart photo; until then it is not used in questions.
+
+## Progress log
+- 2026-12-15: terminology card ("רשימות הספר": 19 prefixes, 11 suffixes, 15 location terms) added to site-src/parts (p01 nav, p02 card), site/index.html rebuilt, and published to the BLS Study artifact (version 1797327177-87f7) and to the artifact "אינפוגרפיקות פרק ב" (version 1797327083-52f3). Card checked against notes/medical-terminology-prefixes-suffixes-from-photos.md by a verifier agent: matches fully.
+- Open: the simulator has no infographics view; not changed.
