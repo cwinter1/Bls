@@ -69,3 +69,4 @@ Keep both schemes as study material: X-ABCDE (course book / slide 3-2) and S-S-A
 - 2026-12-15: groups 'infectious' (18, 4-4) and 'abdtrauma' (16, 3-6) on branch claude/partb-infectious-abdominal-trauma (stacked on PR #21). Verifier next.
 - 2026-12-15: group 'cases' (16 q) from scenarios 19-35 (not 30; no unverified diagnoses beyond the slides) on branch claude/partb-case-questions, stacked on PR #22.
 - 2026-12-15: group 'cardiac2' (19 q, 2-6) on branch claude/partb-cardiac-2-6, stacked on #23.
+- 2026-12-15: three 'all normal vs trigger' questions added inside existing groups (cases, cardiac), not as a separate group, per student's instruction; pneumonia-elderly question (PR #25).
