@@ -328,8 +328,9 @@
   try { var saved = JSON.parse(localStorage.getItem(LS)); if (saved) S = { best: saved.best || {}, seen: saved.seen || {}, ticks: saved.ticks || {} }; } catch (e) {}
   function save() { try { localStorage.setItem(LS, JSON.stringify(S)); } catch (e) {} }
 
+  /* topic 'O' (external sources, 24 q) is excluded: not course material; see notes/quarantine-external-topic-O.json. The published artifact still carries it in BLS_DATA until its index.html is patched. */
   function subjects() {
-    var bank = ((window.BLS_DATA || {}).topics || []).filter(function (t) { return t.ch === 4; }).map(function (t) {
+    var bank = ((window.BLS_DATA || {}).topics || []).filter(function (t) { return t.ch === 4 && t.id !== 'O'; }).map(function (t) {
       var qs = [];
       (t.items || []).forEach(function (i) {
         (i.qs || []).forEach(function (q) {
