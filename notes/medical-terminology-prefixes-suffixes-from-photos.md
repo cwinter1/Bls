@@ -40,5 +40,26 @@ Source: course book "קורס חובש רפואת חירום-נהג אמבולנ
 | Scope | סקופ | מכשיר בדיקה | Laryngoscope: לרינגוסקופ |
 | Scopy | סקופי | בדיקה עם מכשיר | Bronchoscopy: בדיקת סימפונות |
 
+## Location terms (מונחי מיקום), page "טרמינולוגיה רפואית - מונחי מיקום"
+| English | Hebrew |
+|---|---|
+| Superior | עליון |
+| Top | עליון / חלק עליון |
+| Inferior | תחתון |
+| Bottom | תחתון / חלק תחתון |
+| Anterior | אנטריאורי / קדמי |
+| Posterior | פוסטריארי / אחורי |
+| Sagittal | סגיטלי (מלפנים לאחור) |
+| Coronal | קורונלי (מימין לשמאל) |
+| Transverse | רוחבי |
+| Lateral | לטראלי / צדדי |
+| Medial | מדיאלי (אמצעי) |
+| Proximal | פרוקסימלי / מקורב ל- |
+| Distal | דיסטלי / מרוחק מ- |
+| Right | ימין |
+| Left | שמאל |
+
+The page also has a skeleton diagram with the sagittal, coronal and transverse planes and the labels superior, inferior, anterior, posterior, right (lateral), left (lateral) and medial. The diagram is a picture and is not reproduced here.
+
 ## Not yet received
-Location terms (מונחי מיקום) and any prefix rows after "vaso".
+Any prefix rows after "vaso".
