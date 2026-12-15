@@ -61,3 +61,6 @@ Keep both schemes as study material: X-ABCDE (course book / slide 3-2) and S-S-A
 - Open: the simulator has no infographics view; not changed.
 - 2026-12-15: diving infographic (3 cards: pressure and barotrauma, decompression and narcosis, injured diver treatment and chamber; ids x4-ig46a/b/c) added to site-src/parts/p06.html after the 4-5 cards, chapter ד. Source: notes/diving-accidents-4-6-from-photos.md. Unclear transcribed signs were left out. The oxygen card says only what the booklet says (high-concentration oxygen); no contraindication appears in the photos.
 - 2026-12-15: groups 'abdomen' (21 questions, 4-3) and 'docs' (20 questions, 4-8) added to partb.js on branch claude/partb-abdominal-documentation; 'special' (PR #18) published. Verifier run before publish.
+
+- 2026-12-15: vitals cards (x4-ig45v1/v2/v3, PR #16) and 12 vitals questions (group 'vitals' in partb.js, PR #17) merged and published to BLS Study. Student instruction: follow the plan without asking at each step; open PR first, run verifier agents, then publish.
+- 2026-12-15: group 'special' (25 questions: elderly, children, fever, febrile seizure, meningitis, crib death, autism, sensory, nursing patient; sources 4-5 and 4-4) added to partb.js on branch claude/partb-special-patient. Next in plan: 4-3 abdominal, 4-8 documentation, 2-5 respiratory, 4-2 cardiac, diving notes, 5-5, 5-7.
