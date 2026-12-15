@@ -17,3 +17,5 @@ Dementia, peritoneum, digestive system, solid organs, urinary system, appendicit
 
 ## Student's assessment
 The exam was not hard; the gap was missing material, and the earlier practice questions were easier and had less detail than the exam.
+
+- 2026-12-15 (לומד): בתרחיש האישה המבוגרת עם דלקת ריאות כל המדדים תקינים (אין חום, אין לחץ דם גבוה, אין מחלות רקע), והגיל הוא הסחת דעת. מסקנה: אין ALS. אינו משפט מפורש מהשקפים; שקפי 4-1 חסרים.
