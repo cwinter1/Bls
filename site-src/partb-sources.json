@@ -380,7 +380,8 @@
   "pb-rt12": "מצגת 4-7, שקף 19",
   "pb-rt13": "מצגת 4-7, שקף 19",
   "pb-rt14": "מצגת 4-7, שקף 23",
-  "pb-rt15": "מצגת 4-8, שקף 33"
+  "pb-rt15": "מצגת 4-8, שקף 33",
+  "B6b": "מצגת 4-3, שקף 19"
  },
  "trace": {
   "B1a": {
@@ -560,14 +561,13 @@
    "quote": "הקאות דמיות או צואה דמית יחשידו בדימום בדרכי העיכול"
   },
   "B6b": {
-   "status": "conflict",
+   "status": "slide",
    "deck": "4-3",
    "slides": [
-    19,
-    20
+    19
    ],
-   "quote": "דימום בדרכי העיכול העליונות ... כאב קורע, בחילות, הקאות עם/בלי דם, צואה שחורה",
-   "why": "The complaint list (כאב קורע, בחילות, הקאות, צואה שחורה) is on slide 19, whose title is upper GI bleeding (דימום בדרכי העיכול העליונות). The label 'בדרכי העיכול התחתונות' next to it is a diagram label that also appears on slide 20. Slide 20 (lower GI bleeding) lists only causes (polyps, tumors, hemorrhoids, IBD), no complaints. The question's 'lower GI' attribution is not clearly supported; likely should say upper, or the slide layout is ambiguous."
+   "quote": "דימום בדרכי העיכול העליונות ... המטופל עשוי להתלונן על: בטן רגישה, תחושת צריבה, כאבי גזים בקיבה, כאב קורע, בחילות, הקאות עם / בלי דם, צואה שחורה",
+   "why": "Checked against the slide picture (Dec 22): slide 19 is titled upper GI bleeding and the whole complaint list sits under that title. 'בדרכי העיכול התחתונות' is only the vertical label on the lower part of the diagram (also on slide 20). Question reworded from lower to upper."
   },
   "B6c": {
    "status": "slide",
