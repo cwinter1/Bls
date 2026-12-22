@@ -381,7 +381,15 @@
   "pb-rt13": "מצגת 4-7, שקף 19",
   "pb-rt14": "מצגת 4-7, שקף 23",
   "pb-rt15": "מצגת 4-8, שקף 33",
-  "B6b": "מצגת 4-3, שקף 19"
+  "B6b": "מצגת 4-3, שקף 19",
+  "pb-tr0": "מצגת 4-5, שקפים 9, 17",
+  "pb-tr1": "מצגת 4-5, שקפים 9, 17",
+  "pb-tr2": "מצגת 4-5, שקף 17",
+  "pb-tr3": "מצגת 4-5, שקף 17",
+  "pb-tr4": "מצגת 2-5, שקף 25",
+  "pb-tr5": "מצגת 4-5, שקף 9",
+  "pb-tr6": "מצגת 4-5, שקף 9",
+  "pb-tr7": "מצגת 4-5, שקף 17"
  },
  "trace": {
   "B1a": {
@@ -2874,7 +2882,8 @@
    "slides": [
     17
    ],
-   "quote": "ילוד (עד 96 שעות) ... נשימות 30-53"
+   "quote": "ילוד (עד 96 שעות) ... נשימות 30-53",
+   "note": "dropped 22.12: rote age number; slides 4-5/9 and 4-5/17 disagree; replaced by the trend group"
   },
   "pb-v9": {
    "status": "slide",
@@ -3082,7 +3091,8 @@
     9
    ],
    "quote": "<120/80 15-25 60-100 35.9-36.3 65+",
-   "why": "65+ row: temperature 35.9-36.3"
+   "why": "65+ row: temperature 35.9-36.3",
+   "note": "dropped 22.12: rote age number; slides 4-5/9 and 4-5/17 disagree; replaced by the trend group"
   },
   "pb-sp2": {
    "status": "slide",
@@ -3091,7 +3101,8 @@
     9
    ],
    "quote": "<120/80 15-25 60-100 35.9-36.3 65+",
-   "why": "65+ row: respirations 15-25. Adult 12-20 in summary sheet is a different row/source, not the 65+ value."
+   "why": "65+ row: respirations 15-25. Adult 12-20 in summary sheet is a different row/source, not the 65+ value.",
+   "note": "dropped 22.12: rote age number; slides 4-5/9 and 4-5/17 disagree; replaced by the trend group"
   },
   "pb-sp3": {
    "status": "slide",
@@ -3157,7 +3168,8 @@
     17
    ],
    "quote": "Pediatric Advanced Life Support 2020 ... 90-160 8 6חודשים",
-   "why": "PALS row 6 months: pulse 90-160. corrections-vs-picture.md gives generic 'infant' 110-170 from a reference picture, not the PALS table the question names."
+   "why": "PALS row 6 months: pulse 90-160. corrections-vs-picture.md gives generic 'infant' 110-170 from a reference picture, not the PALS table the question names.",
+   "note": "dropped 22.12: rote age number; slides 4-5/9 and 4-5/17 disagree; replaced by the trend group"
   },
   "pb-sp11": {
    "status": "slide",
@@ -3166,7 +3178,8 @@
     17
    ],
    "quote": "18-25 70-110 25 8שנים",
-   "why": "PALS row 8 years: respirations 18-25. corrections-vs-picture.md 'child 12-25 (age 8)' is a different (picture) source; question names PALS 2020."
+   "why": "PALS row 8 years: respirations 18-25. corrections-vs-picture.md 'child 12-25 (age 8)' is a different (picture) source; question names PALS 2020.",
+   "note": "dropped 22.12: rote age number; slides 4-5/9 and 4-5/17 disagree; replaced by the trend group"
   },
   "pb-sp12": {
    "status": "slide",
@@ -3175,7 +3188,8 @@
     17
    ],
    "quote": "100-120 16-22 60-110 40 12שנים",
-   "why": "PALS row 12 years: systolic 100-120"
+   "why": "PALS row 12 years: systolic 100-120",
+   "note": "dropped 22.12: rote age number; slides 4-5/9 and 4-5/17 disagree; replaced by the trend group"
   },
   "pb-c21": {
    "status": "slide",
@@ -3425,6 +3439,38 @@
     33
    ],
    "quote": "new question, see verifier table in notes/partb-retake-trace.md"
+  },
+  "pb-tr0": {
+   "status": "slide",
+   "note": "trend question, 22.12, checked against the slide pictures"
+  },
+  "pb-tr1": {
+   "status": "slide",
+   "note": "trend question, 22.12, checked against the slide pictures"
+  },
+  "pb-tr2": {
+   "status": "slide",
+   "note": "trend question, 22.12, checked against the slide pictures"
+  },
+  "pb-tr3": {
+   "status": "slide",
+   "note": "trend question, 22.12, checked against the slide pictures"
+  },
+  "pb-tr4": {
+   "status": "slide",
+   "note": "trend question, 22.12, checked against the slide pictures"
+  },
+  "pb-tr5": {
+   "status": "slide",
+   "note": "trend question, 22.12, checked against the slide pictures"
+  },
+  "pb-tr6": {
+   "status": "slide",
+   "note": "trend question, 22.12, checked against the slide pictures"
+  },
+  "pb-tr7": {
+   "status": "slide",
+   "note": "trend question, 22.12, checked against the slide pictures"
   }
  }
 }
