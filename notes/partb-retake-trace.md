@@ -11,14 +11,14 @@ site-src/tools/apply_sources.py. Quotes were re-checked by script against the sl
 | Pool before (198 chapter 4 bank, single answer + 169 partb.js) | 367 |
 | Traced to a slide (file + slide number) | 330 |
 | Traced to a transcribed course photo (notes) | 35 (pneumonia/PE 21, diving 12, vitals booklet 2) |
-| Left out of the Part B tab | 2 |
+| Left out of the Part B tab | 1 (pb-cs15; B6b restored Dec 22) |
 | New, for chapter 4 slides with no single-answer question | 16 |
-| Part B tab now | 381, every one with its source |
+| Part B tab now | 382, every one with its source |
 
 ## Left out of the Part B tab (still in the study bank)
-- **B6b** (complaints of lower GI bleeding), 4-3 slides 19-20: the complaint list is on slide 19, titled upper GI bleeding;
-  the label "התחתונות" is a diagram label repeated on slide 20. Three verifier agents: FAIL, the text does not support "lower".
-  Not changed in the bank: needs a look at the slide picture first.
+- **B6b**: back in the tab since 2026-12-22. The slide 19 picture shows the whole complaint list under the title
+  "דימום בדרכי העיכול העליונות"; "התחתונות" is only the side label on the diagram. Question and the B6 review line now say upper GI
+  (source: 4-3 slide 19). Three verifiers (BLS, paramedic, nurse): PASS, no duplicate.
 - **pb-cs15** (older woman with pneumonia, all vitals normal, ALS?): the only source is the student's exam recollection
   (exam-partb-recollections.md). Slides 4-1 are missing. FAIL by all three verifiers.
 
@@ -52,7 +52,7 @@ rt4 "מה מהבאים אינו", rt5 slide wording "מקור אוכל ושתי�
 rt15 explanation says it is a documentation example, not an evacuation rule.
 
 ## Chapter 4 slides still without a question (not testable, skipped)
-4-3 slide 19 (layout ambiguous, see B6b); 4-7 slide 21 (text extraction scrambled); 4-8 slides 13, 16 (app screens), 31 (list of questions only); title and "before we start" slides.
+4-7 slide 21 (text extraction scrambled); 4-8 slides 13, 16 (app screens), 31 (list of questions only); title and "before we start" slides.
 Slides of other decks used by Part B groups (2-1, 2-5, 2-6, 3-2, 3-5, 5-5, 5-7) are only partly covered; they belong to Part A
 chapters and were not extended here.
 
