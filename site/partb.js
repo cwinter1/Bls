@@ -1,9 +1,9 @@
-/* BLS Study: "מבחן חלק ב" tab. Lessons 22-29, exam 13.12.2026.
+/* BLS Study: "מבחן חלק ב" tab. Lessons 22-29, exam (retake) 30.12.2026.
    Content comes only from course slides: chapter 4 question bank already in the page,
    plus questions below from slides 2-1, 3-2 and 3-5. */
 (function () {
   'use strict';
-  var EXAM = '2026-12-13';
+  var EXAM = '2026-12-30';
   var LS = 'bls-partb';
   var tabs = document.querySelector('.tabs');
   var simSection = document.getElementById('view-sim');
@@ -510,12 +510,12 @@
   function home() {
     var subs = subjects();
     var total = subs.reduce(function (n, s) { return n + s.qs.length; }, 0);
-    var h = '<div class="card bcard"><div class="bbig">' + countdown() + '</div><p class="bsub">13.12.2026 בשעה 17:00. שיעורים 22-29.</p>' +
+    var h = '<div class="card bcard"><div class="bbig">' + countdown() + '</div><p class="bsub">רביעי 30.12.2026 בשעה 17:00, עיוני ומעשי. שיעורים 22-29.</p>' +
       '<button type="button" class="bprimary" data-pb="exam">מבחן עיוני (' + Math.min(30, total) + ' שאלות)</button>' +
       '<p class="bsub">' + (S.best.exam != null ? 'ציון מיטבי ' + S.best.exam + '%' : 'עוד לא נעשה') + '</p></div>';
     var dn = dueToday([].concat.apply([], subs.map(function (s) { return s.qs; }))).length;
     h += '<div class="card bcard"><h2>סט יומי מעורב</h2><p class="bsub">' + DAILY + ' שאלות מכל הנושאים, כל שאלה עם השקף שממנו נלקחה. שאלה שטעית בה חוזרת מחר, ואחר כך אחרי 3 ו-7 ימים. ' + (dn ? dn + ' שאלות לחזרה היום.' : 'אין היום שאלות לחזרה.') + '</p><button type="button" class="bprimary" data-pb="daily">לסט של היום</button>' + (S.best.daily != null ? '<p class="bsub">ציון מיטבי ' + S.best.daily + '%</p>' : '') + '</div>';
-    h += '<div class="card bcard"><h2>תוכנית 10 ימים</h2><p class="bsub">20-29.12, יום אחרי יום, עם הנושאים והצ׳קליסטים.</p><button type="button" class="bprimary" data-pb="plan">לתוכנית</button></div>';
+    h += '<div class="card bcard"><h2>תוכנית 10 ימים</h2><p class="bsub">20-30.12, יום אחרי יום, עם הנושאים והצ׳קליסטים, ומ-22.12 גם שאלות להפסקות בעבודה.</p><button type="button" class="bprimary" data-pb="plan">לתוכנית</button></div>';
     h += '<div class="card bcard"><h2>אינפוגרפיקות</h2><button type="button" class="bsec" data-pb="abcde">חולה: ABCDE, מדדים ו-ALS</button><button type="button" class="bsec" data-pb="xabc">טראומה: XABCDE</button></div>';
     h += '<div class="card bcard"><h2>תרגול לפי נושא</h2><p class="bsub">שאלה אחת בכל פעם, עד 10 לנושא. עוברים ב-80%.</p><div class="blist">';
     subs.forEach(function (s) {
@@ -533,7 +533,7 @@
     return h + '</div>';
   }
 
-  /* ---------- 10-day study plan (20-29.12.2026), mapped to the groups above ---------- */
+  /* ---------- 10-day study plan (20-30.12.2026), mapped to the groups above ---------- */
   var PLAN = [
     ['2026-12-20', 'ראשון 20.12', '20 דק׳', 'למצוא איפה איבדת נקודות', 'לברר מהודעת המועד החוזר: תאריך, שעה, מקום, פורמט וטופס ציונים. אחר כך לחזור על פריט אחד שפספסת, בלי עזרים.', [['check', 'patient']]],
     ['2026-12-21', 'שני 21.12', '20 דק׳', 'לתקן את הטעות הגדולה', 'צ׳קליסט טראומה מהזיכרון, ואז שני נושאי טראומה.', [['check', 'trauma'], ['quiz', 'trauma'], ['quiz', 'tamp']]],
@@ -544,21 +544,50 @@
     ['2026-12-26', 'שבת 26.12', '35 דק׳', 'לתקן ולבחון שוב', 'לתקן את שתי הטעויות. מחלות זיהומיות והחולה המיוחד.', [['quiz', 'infectious'], ['quiz', 'special'], ['quiz', 'special2']]],
     ['2026-12-27', 'ראשון 27.12', '20 דק׳', 'תיעוד, צלילה וסימנים חיוניים', 'נושאים משלימים משיעורים 25-26.', [['quiz', 'docs'], ['quiz', 'diving'], ['quiz', 'vitals']]],
     ['2026-12-28', 'שני 28.12', '30 דק׳', 'סימולציה שנייה עם תזמון', 'מבחן עיוני מעורב, ואחריו מקרה מעשי אחד לפי הצ׳קליסט.', [['exam', ''], ['check', 'patient'], ['check', 'trauma']]],
-    ['2026-12-29', 'שלישי 29.12', '15 דק׳', 'סקירה קלה ולוגיסטיקה', 'לעבור על רשימת הטעויות, לאשר שעת הגעה ומה להביא. לעצור שם.', []]
+    ['2026-12-29', 'שלישי 29.12', '15 דק׳', 'סקירה קלה ולוגיסטיקה', 'לעבור על רשימת הטעויות, לאשר שעת הגעה ומה להביא. לעצור שם.', []],
+    ['2026-12-30', 'רביעי 30.12', '15 דק׳', 'יום המבחן', 'המבחן בשעה 17:00, עיוני ומעשי. בבוקר רק הסט היומי, בלי חומר חדש.', [['daily', '']]]
   ];
+  /* added 22.12: on top of each day above. Work breaks: about 50 questions a day in two or three breaks, topic by topic (unseen first),
+     so the whole Part B set is seen once by 29.12; the topics from the first attempt come first. At home or on the bus: the source slide of every miss, read whole,
+     and 15-20 minutes of practical out loud. Mocks on 24.12 and 29.12 in one block each. */
+  var PLUS = {
+    '2026-12-22': [['quiz', 'A'], ['quiz', 'cardiac'], ['quiz', 'special2'], ['quiz', 'vitals']],
+    '2026-12-23': [['quiz', 'D'], ['quiz', 'special']],
+    '2026-12-24': [['exam', ''], ['quiz', 'C'], ['quiz', 'infectious'], ['check', 'patient']],
+    '2026-12-25': [['quiz', 'pneumope'], ['quiz', 'diving'], ['quiz', 'resp'], ['check', 'trauma']],
+    '2026-12-26': [['quiz', 'cardiac2'], ['quiz', 'tamp'], ['quiz', 'B'], ['check', 'patient']],
+    '2026-12-27': [['quiz', 'abdomen'], ['quiz', 'abdtrauma'], ['quiz', 'trauma'], ['quiz', 'anam'], ['quiz', 'cases']],
+    '2026-12-28': [['quiz', 'E'], ['quiz', 'monitor'], ['quiz', 'lifestyle'], ['quiz', 'retake'], ['check', 'trauma']],
+    '2026-12-29': [['quiz', 'F'], ['quiz', 'docs'], ['exam', ''], ['check', 'patient'], ['check', 'trauma']]
+  };
+  var PLUSNOTE = {
+    '2026-12-22': 'הערב תפוס: רק הסט היומי.',
+    '2026-12-23': 'ערב קורס: רק הסט היומי.',
+    '2026-12-24': 'מבחן עיוני מעורב ברצף אחד, כמו במבחן. אחר כך השקף של כל טעות ו-20 דק׳ ציר חולה בקול.',
+    '2026-12-25': 'השקף של כל טעות, ו-20 דק׳ טראומה בקול.',
+    '2026-12-26': 'חזרה על הטעויות מול השקפים, ו-20 דק׳ ציר חולה בקול.',
+    '2026-12-27': 'משמרת בערב: רק הסט היומי.',
+    '2026-12-28': 'השקף של כל טעות, ו-20 דק׳ טראומה בקול.',
+    '2026-12-29': 'במקום הסקירה הקלה: מבחן עיוני מעורב אחרון ברצף אחד, רק הטעויות, מקרה אחד מכל סוג בקול, ולישון מוקדם.'
+  };
   function planTask(k) {
     if (k[0] === 'check') return '<button type="button" class="bbtn" data-pb="check" data-id="' + k[1] + '"><b>' + CHECKS[k[1]].title + '</b><small>רשימת תיוג</small></button>';
-    if (k[0] === 'exam') return '<button type="button" class="bbtn" data-pb="exam"><b>מבחן עיוני מעורב</b><small>30 שאלות</small></button>';
+    if (k[0] === 'exam') return '<button type="button" class="bbtn" data-pb="exam"><b>מבחן עיוני מעורב</b><small>30 שאלות' + (S.best.exam != null ? ' · ציון מיטבי ' + S.best.exam + '%' : '') + '</small></button>';
+    if (k[0] === 'daily') return '<button type="button" class="bbtn" data-pb="daily"><b>סט יומי מעורב</b><small>' + DAILY + ' שאלות</small></button>';
     var s = subjects().filter(function (x) { return x.id === k[1]; })[0];
     if (!s) return '';
     var best = S.best[s.id];
-    return '<button type="button" class="bbtn' + (best >= 80 ? ' bdone' : '') + '" data-pb="quiz" data-id="' + esc(s.id) + '"><b>' + esc(s.title) + '</b><small>' + (best != null ? 'ציון מיטבי ' + best + '% · ' : '') + s.qs.length + ' שאלות</small></button>';
+    return '<button type="button" class="bbtn' + (best >= 80 ? ' bdone' : '') + '" data-pb="quiz" data-id="' + esc(s.id) + '"><b>' + esc(s.title) + '</b><small>' + (best != null ? 'ציון מיטבי ' + best + '% · ' : '') + s.qs.filter(function (q) { return S.seen[q.id]; }).length + ' מתוך ' + s.qs.length + ' נראו</small></button>';
   }
   function plan() {
     var n = new Date(), today = n.getFullYear() + '-' + ('0' + (n.getMonth() + 1)).slice(-2) + '-' + ('0' + n.getDate()).slice(-2);
-    var h = '<button type="button" class="bback" data-pb="home">חזרה</button><div class="card bcard"><h2>תוכנית 10 ימים: 20-29.12</h2><p class="bsub">יעד: 30.12 (מועד לא מאושר). בימי קורס בין 17:00 ל-22:00: עד 10 דקות לפני השיעור, שליפה מהזיכרון בלבד. אם המועד זז: להשאיר את הבדיקה הראשונה, את הסימולציה השנייה יומיים לפני, ואת הסקירה הקלה יום לפני.</p></div>';
+    var h = '<button type="button" class="bback" data-pb="home">חזרה</button><div class="card bcard"><h2>תוכנית 10 ימים: 20-30.12</h2><p class="bsub">המבחן: רביעי 30.12 בשעה 17:00, עיוני ומעשי. בימי קורס בין 17:00 ל-22:00: עד 10 דקות לפני השיעור, שליפה מהזיכרון בלבד. אם המועד זז: להשאיר את הבדיקה הראשונה, את הסימולציה השנייה יומיים לפני, ואת הסקירה הקלה יום לפני.</p></div>' +
+      '<div class="card bcard"><h2>תוספת מ-22.12</h2><p class="bsub">בהפסקות בעבודה: כ-50 שאלות ביום בשניים-שלושה סבבים, כך שעד 29.12 כל שאלות חלק ב נראו פעם אחת. קודם הנושאים מהניסיון הראשון: ALS והפרעות קצב, לחץ דם לפי גיל ו-PALS, חום בילדים, דלקת קרום המוח, צלילה ודלקת ריאות. בבית או באוטובוס: השקף של כל טעות, קוראים את כולו ולא רק את התשובה, ו-15 עד 20 דק׳ מעשי בקול לפי הצ׳קליסט. בנוסף לסימולציה של 28.12, עוד שני מבחנים מעורבים, ב-24.12 וב-29.12, כל אחד ברצף אחד. היעד במבחנים: 85% ומעלה.</p></div>';
     PLAN.forEach(function (d) {
-      h += '<details class="card bcard"' + (d[0] === today ? ' open' : '') + '><summary><h2>' + d[1] + ' · ' + d[3] + (d[0] === today ? ' (היום)' : '') + '</h2></summary><p class="bsub">' + d[2] + '. ' + d[4] + '</p><div class="blist">' + d[5].map(planTask).join('') + '</div></details>';
+      var plus = PLUS[d[0]], done = (S.ticks.plan || {})[d[0]];
+      h += '<details class="card bcard"' + (d[0] === today ? ' open' : '') + '><summary><h2>' + (done ? '✓ ' : '') + d[1] + ' · ' + d[3] + (d[0] === today ? ' (היום)' : '') + '</h2></summary><p class="bsub">' + d[2] + '. ' + d[4] + '</p><div class="blist">' + d[5].map(planTask).join('') + '</div>' +
+        (plus ? '<p class="bsub"><b>תוספת מ-22.12, בהפסקות בעבודה:</b> כל נושא עד שכל השאלות שלו נראו (כל סבב מביא קודם שאלות שלא ראית). ' + esc(PLUSNOTE[d[0]] || '') + '</p><div class="blist">' + plus.map(planTask).join('') + '</div>' : '') +
+        '<label class="pbc"><input type="checkbox" data-plan="' + d[0] + '"' + (done ? ' checked' : '') + '><span>סיימתי את היום</span></label></details>';
     });
     return h;
   }
@@ -727,6 +756,8 @@
   }
 
   view.addEventListener('change', function (ev) {
+    var pd = ev.target.getAttribute('data-plan');
+    if (pd != null) { var pt = S.ticks.plan || (S.ticks.plan = {}); if (ev.target.checked) pt[pd] = true; else delete pt[pd]; save(); render(); return; }
     var i = ev.target.getAttribute('data-tick');
     if (i == null) return;
     var t = S.ticks[st.id] || (S.ticks[st.id] = {});
