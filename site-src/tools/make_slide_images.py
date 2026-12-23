@@ -1,5 +1,5 @@
 """Renders the slide pictures that "הצג שקף" opens: Part B tab, study tab questions, flashcards and infographic.
-Collects slide ids from partb-sources.json, bank.json (q.sl, card.sl) and info-slides.json.
+Collects slide ids from partb-sources.json, bank.json (q.sl, card.sl), info-slides.json and cases.json.
 
 Reads the source labels in site-src/partb-sources.json ("מצגת 4-3, שקף 19", "שקפים 24-25", "שקפים 17, 24"),
 renders each slide once from slides/<deck>-*.pdf with pdftoppm (1000 px wide, JPEG quality 70)
@@ -22,6 +22,7 @@ bank = json.load(open(os.path.join(here, '..', 'bank.json'), encoding='utf8'))
 ids = [x for t in bank['topics'] for i in t['items'] for q in i['qs'] for x in q.get('sl', [])]
 ids += [x for d in bank['cards']['decks'] for c in d['cards'] for x in c.get('sl', [])]
 ids += [x for v in json.load(open(os.path.join(here, '..', 'info-slides.json'), encoding='utf8'))['cards'].values() for x in v]
+ids += [x for ch in json.load(open(os.path.join(here, '..', 'cases.json'), encoding='utf8'))['chapters'] for c in ch['cases'] for q in c['qs'] for x in q.get('sl', [])]
 for x in ids:
     deck, _, n = x.rpartition('-'); want.add((deck, int(n)))
 out = os.path.join(root, 'site', 'slides'); os.makedirs(out, exist_ok=True)
