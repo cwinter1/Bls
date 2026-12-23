@@ -1,8 +1,17 @@
 #!/usr/bin/env python3
-"""Assemble the static BLS site from the transcribed parts. Usage: build.py OUTDIR"""
+"""Assemble BLS Study from the parts. Usage: build.py [OUTDIR] [--artifact ARTDIR]
+
+OUTDIR (default ../site) gets the GitHub site. With --artifact, ARTDIR also gets the BLS Study artifact:
+the same middle (infographics, question bank, app) between the artifact's own head and tail kept in
+artifact/ (its page styles, the inline simulator and its pictures). Publish ARTDIR/index.html and partb.js.
+One set of content files, so the site and the artifact no longer drift apart."""
 import re, sys, os, shutil
 here = os.path.dirname(os.path.abspath(__file__))
-out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "..", "site")
+args = sys.argv[1:]
+art = None
+if "--artifact" in args:
+    k = args.index("--artifact"); art = args[k + 1]; del args[k:k + 2]
+out = args[0] if args else os.path.join(here, "..", "site")
 P = lambda n: open(os.path.join(here, "parts", n), encoding="utf8").read()
 
 head = '''<!DOCTYPE html>
@@ -42,7 +51,8 @@ rest = rest8 + P("p09.html")
 p10 = P("p10.html").split("\n")
 cut = next(i for i, l in enumerate(p10) if l.startswith("<script>window.IMG1="))
 rest += "\n".join(p10[:cut]) + "\n"
-html = head + info + rest + "\n</body></html>\n"
+middle = info + rest
+html = head + middle + "\n</body></html>\n"
 # site adaptations
 html = html.replace("ההתקדמות נשמרת רק במכשיר הזה. פתח את הדף ב-Claude כדי לשמור בין מכשירים.",
                     "ההתקדמות נשמרת רק במכשיר הזה.")
@@ -55,3 +65,14 @@ with open(os.path.join(here, "simbank.json"), encoding="utf8") as fh:
 for f in ("style.css", "partb.js"):
     shutil.copy(os.path.join(here, f), out)
 print("built", out, len(html))
+if art:
+    A = lambda n: open(os.path.join(here, "artifact", n), encoding="utf8").read()
+    mid = middle.split('<script src="partb.js"></script>')[0]
+    hold = '<div class="ig-key">תמונות הטבלה לא נכללות בגרסת האתר.</div>'
+    assert mid.count(hold) == 1
+    mid = mid.replace(hold, A("abcde-tables.html"))
+    page = A("head.html") + mid + A("tail.html")
+    os.makedirs(art, exist_ok=True)
+    open(os.path.join(art, "index.html"), "w", encoding="utf8").write(page)
+    shutil.copy(os.path.join(here, "partb.js"), art)
+    print("built artifact", art, len(page))
