@@ -84,3 +84,10 @@ Keep both schemes as study material: X-ABCDE (course book / slide 3-2) and S-S-A
 - Part B navigation: "חזרה" goes back to the screen you came from; a today card at the top lists today's plan tasks with done marks; the checklist has "סיימתי".
 - Main tab: the old "מבחן חלק ב" exam (120 base, dated 13.12) removed; its countdown now points to the final exam, 13.01.2027.
 - Checks: `node site-src/tools/check-partb-nodom.js site/partb.js`, `node site-src/tools/check-partb-flow.js site/partb.js`. Front-end and back-end review: first FAIL (3 sync bugs), fixed, then PASS.
+
+## 2026-12-23: options rebalanced (the longest option was the answer)
+- Chris noticed the correct option was always the longest. Before: 296 of 384 Part B questions (77%), with the correct option about 1.9 times longer than the wrong ones on average. In the whole bank it was 82%.
+- 303 questions got new options in `site-src/partb-options.json`, written into partb.js by `python3 site-src/tools/apply_options.py`. The correct option keeps the slide's meaning (44 were shortened), and the wrong options are facts from the same deck that the slides make wrong.
+- Verifiers (BLS, paramedic, nurse) checked every rewrite against the slide text, the pictures and the photo notes: 289 PASS, 14 FIX, 0 FAIL.
+- After: the correct option is the only longest one in 69 of 384 (18%), and tied for longest in 127 (33%), mostly where all options are the same length.
+- Chapters 1-5 in the main tab still have the long correct option. That fix comes with stage 2.
