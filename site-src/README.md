@@ -9,9 +9,11 @@ Embedded images (table scans, simulator case pictures) are not included.
 - `parts/p01..p10.html` — raw slices of the original document, in order (p09, the old inline question bank, replaced by `bank.json`; `<!--BANK-->` in p08 marks where it goes)
 - `style.css`, `partb.js` — styles and the "Part B" tab script
 - `build.py OUTDIR` — assembles `index.html` (+ copies css/js) into OUTDIR; the output goes to `bls/` in the pages repo
-- Progress is stored in localStorage only. The simulator tab embeds `sim/` (the newer standalone simulator, chapters 1–6 plus mixed exams).
+- Tabs: לימוד (topics, items, flashcards), תרגול ומבחנים (chapter practice, exams, final mock, plan to 13.01), מעשי: מקרים (case simulator), אינפוגרפיקה; partb.js adds מבחן חלק ב.
+- `cases.json` — the one case bank for the case simulator (6 chapters, 162 cases), every question with `s`, `sl` and `ev` (slide quote), checked against the slides on 23.12.2026. `sim-cases.js` is the simulator itself, the same code on the site and in the artifact (mounted in `#sim-host`); the picture next to a question is its first slide.
+- Progress: study, practice and plan in the artifact db doc `settings/bls` (site: localStorage); the case simulator keeps its scores in localStorage.
 
-## Simulator question bank
-`simbank.json` is the study-tab question bank flattened for the simulator (served as `sim/bank.js`). `build.py` writes it from `bank.json` on every build.
+## Flat question list
+`simbank.json` is the study bank flattened, written by `build.py` from `bank.json` on every build; the Part B checks in `tools/` read it.
 Slide pictures: `python3 site-src/tools/make_slide_images.py` renders every slide that `bank.json`, `info-slides.json` and `partb-sources.json` point to into `site/slides/`.
-Simulator localStorage: `sim_seen_bank` (rotation), `sim_miss_bank` (mistakes exam), `sim_hist` (run history).
+Case simulator localStorage: `sim_st_<n>` (per question), `sim_tp_<n>` (per topic), `sim_hist_<n>` (runs), `sim_best_<n>`.

@@ -399,10 +399,11 @@ footer.st p { margin: 0; font-size: 13px; color: var(--muted); min-height: 1.2em
   </header>
 
   <div class="tabs" role="tablist">
-    <button class="tab" role="tab" id="tab-bls" data-tab="study" aria-selected="true">כרטיסיות ומבחנים</button>
+    <button class="tab" role="tab" id="tab-bls" data-tab="study" aria-selected="true">לימוד</button>
+    <button class="tab" role="tab" id="tab-prac" data-tab="practice" aria-selected="false">תרגול ומבחנים</button>
+    <button class="tab" role="tab" id="tab-sim" data-tab="sim" aria-selected="false">מעשי: מקרים</button>
     <button class="tab" role="tab" id="tab-info" data-tab="info" aria-selected="false">אינפוגרפיקה</button>
-    <button class="tab" role="tab" id="tab-sim" data-tab="sim" aria-selected="false">סימולטור</button>
   </div>
 
   <section id="view-bls" lang="he" dir="rtl"><div id="bls-root"></div></section>
-  <section id="view-sim" hidden lang="he" dir="rtl"><div style="text-align:center;margin:12px 0"><a href="https://claude.ai/artifact/2rndiuwnHZH2GAoZpYpMxD" target="_blank" rel="noopener" style="display:inline-block;background:#d6411f;color:#fff;font-weight:700;font-size:16px;padding:12px 22px;border-radius:12px;text-decoration:none">פתח את הסימולטור המעודכן (כולל מבחן מסכם 1-3) ↗</a></div><div style="text-align:center;margin:8px 0"><a href="https://script.google.com/macros/s/AKfycbzfBafWhkAyJmppfXoFDdNMVkBFIAAn_fPVayOBCeUgt3EUhP2-oRIFMu89XSEMUU_jZQ/exec" target="_blank" rel="noopener" style="color:inherit;font-size:13px;text-decoration:underline">פתח את הסימולטור כאפליקציה לשיתוף ↗</a></div><div id="sim-host"></div></section>
+  <section id="view-sim" hidden lang="he" dir="rtl"><div id="sim-host"></div></section>
