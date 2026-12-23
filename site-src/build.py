@@ -101,8 +101,29 @@ if art:
     hold = '<div class="ig-key">תמונות הטבלה לא נכללות בגרסת האתר.</div>'
     assert mid.count(hold) == 1
     mid = mid.replace(hold, A("abcde-tables.html"))
-    page = A("head.html") + mid + A("tail.html")
+    page = A("head.html") + "<script>" + A("slidepack.js") + "</script>" + mid + A("tail.html")
     os.makedirs(art, exist_ok=True)
     open(os.path.join(art, "index.html"), "w", encoding="utf8").write(page)
     shutil.copy(os.path.join(here, "partb.js"), art)
-    print("built artifact", art, len(page))
+    # slide pictures: the artifact holds at most 512 files, so one pack per deck (artifact/slidepack.js loads it),
+    # plus separate .jpg files for the Part B slides so the Part B tab needs no pack
+    import base64, re as _re
+    sd, ad = os.path.join(out, "slides"), os.path.join(art, "slides")
+    if os.path.isdir(ad): shutil.rmtree(ad)
+    os.makedirs(ad)
+    pb = set()
+    for v in json.load(open(os.path.join(here, "partb-sources.json"), encoding="utf8"))["labels"].values():
+        for deck, nums in _re.findall(r'מצגת (\d-\d+), (?:שקף|שקפים) ([\d ,\-]+)', v):
+            for part in nums.split(","):
+                part = part.strip()
+                if not part: continue
+                a, _, b = part.partition("-")
+                for n in range(int(a), int(b or a) + 1): pb.add("%s-%d.jpg" % (deck, n))
+    packs = {}
+    for f in sorted(os.listdir(sd)):
+        deck, _, n = f[:-4].rpartition("-")
+        packs.setdefault(deck, {})[n] = "data:image/jpeg;base64," + base64.b64encode(open(os.path.join(sd, f), "rb").read()).decode()
+        if f in pb: shutil.copy(os.path.join(sd, f), ad)
+    for deck, d in packs.items():
+        open(os.path.join(ad, "p-" + deck + ".js"), "w").write("(window.__blsSP=window.__blsSP||{})[" + json.dumps(deck) + "]=" + json.dumps(d, separators=(",", ":")) + ";\n")
+    print("built artifact", art, len(page), "packs", len(packs), "part B jpg", len(os.listdir(ad)) - len(packs))
