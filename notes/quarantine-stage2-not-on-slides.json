@@ -1,0 +1,864 @@
+{
+ "_about": "Removed in stage 2 (23.12.2026): not supported by any course slide. Restore only with a slide source.",
+ "questions": [
+  {
+   "topic": "a",
+   "q": {
+    "id": "a11a",
+    "t": "mc",
+    "q": "איך סופרים קצב נשימות לדקה?",
+    "o": [
+     "סופרים 30 שניות ומכפילים ב-2",
+     "סופרים 10 שניות ומכפילים ב-6 בלי לבדוק עומק",
+     "מעריכים לפי מראה בלבד",
+     "סופרים רק נשימה אחת"
+    ],
+    "a": [
+     0
+    ],
+    "e": "סופרים נשימות במשך 30 שניות ומכפילים ב-2. (מצגת 2-1)"
+   },
+   "why": "counting breaths for 30 seconds x2 is not on any slide of 2-1 (or any other deck text searched); slide 13 only gives normal values 12-20"
+  },
+  {
+   "topic": "P1",
+   "q": {
+    "id": "P1a1",
+    "t": "mc",
+    "q": "כאב בבטן המתחיל בטבור ועובר לרביע ימני תחתון מאפיין מה?",
+    "o": [
+     "דלקת תוספתן",
+     "חסימת מעיים",
+     "כיב קיבה",
+     "אנוריזמה"
+    ],
+    "a": [
+     0
+    ],
+    "e": "כאב בטבור לרביע ימני תחתון (נקודת מק-ברני) = דלקת תוספתן."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P1",
+   "q": {
+    "id": "P1a2",
+    "t": "multi",
+    "q": "אילו סימני אזהרה בבטן?",
+    "o": [
+     "בטן קשה כלוח",
+     "הגנת שרירים",
+     "חוסר צלילי מעי",
+     "כאב קל בלבד"
+    ],
+    "a": [
+     0,
+     1,
+     2
+    ],
+    "e": "סימני אזהרה: בטן קשה כלוח, הגנת שרירים, חוסר צלילי מעי."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P1",
+   "q": {
+    "id": "P1a3",
+    "t": "mc",
+    "q": "מה מיצב הנוחות לחולה עם כאב בטן?",
+    "o": [
+     "שכיבה עם ברכיים כפופות",
+     "ישיבה זקופה",
+     "עמידה",
+     "שכיבה על הבטן"
+    ],
+    "a": [
+     0
+    ],
+    "e": "שכיבה עם ברכיים כפופות מרפה שרירי הבטן."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P1",
+   "q": {
+    "id": "P1a4",
+    "t": "mc",
+    "q": "מה גורם עיקרי לחסימת מעיים?",
+    "o": [
+     "הידבקויות, בקע, גידול",
+     "דלקת בלבד",
+     "הרעלת מזון",
+     "עצירות פשוטה"
+    ],
+    "a": [
+     0
+    ],
+    "e": "חסימת מעיים: הידבקויות, בקע, גידול, פיתול מעי."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P2",
+   "q": {
+    "id": "P2a1",
+    "t": "mc",
+    "q": "מה מסכת הנשימה לחשיפה למחלות מועברות באוויר?",
+    "o": [
+     "N95/FFP3",
+     "מסכה כירורגית",
+     "מסכת חמצן",
+     "אין צורך"
+    ],
+    "a": [
+     0
+    ],
+    "e": "TB וחצבת דורשות N95/FFP3."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P2",
+   "q": {
+    "id": "P2a2",
+    "t": "multi",
+    "q": "אילו מחלות מועברות בדם?",
+    "o": [
+     "HIV/AIDS",
+     "הפטיטיס B/C",
+     "שחפת",
+     "חצבת"
+    ],
+    "a": [
+     0,
+     1
+    ],
+    "e": "HIV והפטיטיס B/C מועברות בדם."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P2",
+   "q": {
+    "id": "P2a3",
+    "t": "mc",
+    "q": "מהם סימני ספסיס?",
+    "o": [
+     "חום, טכיקרדיה, טכיפניאה, בלבול, היפוטנסיה",
+     "כאב בטן בלבד",
+     "שיעול בלבד",
+     "פריחה בלבד"
+    ],
+    "a": [
+     0
+    ],
+    "e": "ספסיס: חום, טכיקרדיה, טכיפניאה, בלבול, היפוטנסיה."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P3",
+   "q": {
+    "id": "P3a1",
+    "t": "mc",
+    "q": "מה עיקרון המינון בילדים?",
+    "o": [
+     "לפי משקל",
+     "לפי גיל בלבד",
+     "כמו מבוגר קטן",
+     "אין הבדל"
+    ],
+    "a": [
+     0
+    ],
+    "e": "בילדים מינון לפי משקל גוף (mg/kg)."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P3",
+   "q": {
+    "id": "P3a2",
+    "t": "mc",
+    "q": "כיצד מתמודדים עם חולה נפש אגרסיבי?",
+    "o": [
+     "קול רגוע, מרחק, הסרת עצמים, גיבוי",
+     "עימות ישיר",
+     "החזקה פיזית מיידית",
+     "התעלמות"
+    ],
+    "a": [
+     0
+    ],
+    "e": "חולה נפש: קול רגוע, מרחק בטוח, הסר עצמים, גיבוי."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P4",
+   "q": {
+    "id": "P4a1",
+    "t": "mc",
+    "q": "מה מייצג S ב-OPQRST?",
+    "o": [
+     "Severity - עוצמת כאב 1-10",
+     "Signs",
+     "Site",
+     "Symptoms"
+    ],
+    "a": [
+     0
+    ],
+    "e": "S = Severity: עוצמת הכאב 1-10."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P4",
+   "q": {
+    "id": "P4a2",
+    "t": "mc",
+    "q": "מה מייצג L ב-SAMPLE?",
+    "o": [
+     "Last oral intake",
+     "Level of consciousness",
+     "Location",
+     "Left"
+    ],
+    "a": [
+     0
+    ],
+    "e": "L = Last oral intake - חיוני לפני ניתוח."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P4",
+   "q": {
+    "id": "P4a3",
+    "t": "mc",
+    "q": "מה מייצג R ב-OPQRST?",
+    "o": [
+     "Radiation - האם הכאב מקרין",
+     "Rate",
+     "Response",
+     "Rhythm"
+    ],
+    "a": [
+     0
+    ],
+    "e": "R = Radiation - האם הכאב מקרין."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P5",
+   "q": {
+    "id": "P5a1",
+    "t": "mc",
+    "q": "מה מיצב החולה בתאונת צלילה?",
+    "o": [
+     "שכיבה שטוחה",
+     "ישיבה",
+     "ברכיים כפופות",
+     "עמידה"
+    ],
+    "a": [
+     0
+    ],
+    "e": "שכיבה שטוחה - מונע הצטברות בועות גז בלב."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P5",
+   "q": {
+    "id": "P5a2",
+    "t": "mc",
+    "q": "מהו הטיפול היחיד ל-DCS?",
+    "o": [
+     "חדר לחץ",
+     "חמצן בלבד",
+     "IV בלבד",
+     "מנוחה"
+    ],
+    "a": [
+     0
+    ],
+    "e": "DCS = חדר לחץ (Recompression Chamber)."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P5",
+   "q": {
+    "id": "P5a3",
+    "t": "multi",
+    "q": "אילו תסמיני DCS?",
+    "o": [
+     "כאבי מפרקים",
+     "סחרחורת",
+     "שיתוק/עקצוצים",
+     "חום גבוה בלבד"
+    ],
+    "a": [
+     0,
+     1,
+     2
+    ],
+    "e": "DCS: כאבי מפרקים, סחרחורת, שיתוק, עקצוצים."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P6",
+   "q": {
+    "id": "P6a1",
+    "t": "mc",
+    "q": "איזה וונפלון הגדול ביותר?",
+    "o": [
+     "G14 (כתום)",
+     "G24 (צהוב)",
+     "G20 (ורוד)",
+     "G16 (אפור)"
+    ],
+    "a": [
+     0
+    ],
+    "e": "G14 = גדול ביותר. ב-Gauge: מספר קטן = סלת גדולה."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P6",
+   "q": {
+    "id": "P6a2",
+    "t": "mc",
+    "q": "בזווית כמה מעלות מכניסים וונפלון?",
+    "o": [
+     "15-30°",
+     "45-90°",
+     "0°",
+     "60-80°"
+    ],
+    "a": [
+     0
+    ],
+    "e": "הכנסת וונפלון בזווית 15-30°."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  },
+  {
+   "topic": "P6",
+   "q": {
+    "id": "P6a3",
+    "t": "mc",
+    "q": "מה הסימן שהוונפלון בוריד?",
+    "o": [
+     "דם בתא הבזקה",
+     "כאב חזק",
+     "נפיחות",
+     "חוסר תחושה"
+    ],
+    "a": [
+     0
+    ],
+    "e": "דם בתא הבזקה (Flashback) = הוונפלון בוריד."
+   },
+   "why": "Part B mini-topic, not matched to a slide; Part B has its own tab"
+  }
+ ],
+ "flashcards": [
+  {
+   "deck": "ab",
+   "card": {
+    "id": "ab9",
+    "f": "כמה בדיקות בכל אות (טבלת הסיכום)?",
+    "b": [
+     "A: שתי בדיקות (נפיחות ופריחה, חנק וכיחלון).",
+     "B: שתי בדיקות + מכשיר (עס״ק, קולות נשימה, סטורציה).",
+     "C: שתי בדיקות + מכשיר (עס״ק, עור, לחץ דם).",
+     "D: שלוש בדיקות + מכשיר (אישונים, מכשיר סוכר, F.A.S.T, AVPU)."
+    ]
+   },
+   "why": "no slide counts checks per letter; 2-1-23 lists foreign bodies, odd smells, lip burns, swelling in mouth/neck; no count on any slide; 2-1-24 lists sounds, rate/depth/regularity, effort signs, cyanosis, saturation; no count on any slide; 2-1-27 also lists capillary refill; no count on any slide; 2-1-"
+  },
+  {
+   "deck": "ab",
+   "card": {
+    "id": "ab22",
+    "f": "B (נשימה): מה עושים בפועל?",
+    "b": []
+   },
+   "why": "no back line on slides"
+  },
+  {
+   "deck": "dz",
+   "card": {
+    "id": "dz6",
+    "f": "COPD: מה הממצאים ב-A, B, C, D, E ובמדדים?",
+    "b": [
+     "A: תקין.",
+     "B: צפצופים, קוצר נשימה, נשיפה ממושכת.",
+     "C: דופק מהיר.",
+     "D: לרוב תקין.",
+     "E: שימוש בשרירי עזר.",
+     "מדדים: סטורציה נמוכה."
+    ]
+   },
+   "why": "wheezes and prolonged expiration are asthma signs (2-5-9); COPD slide 2-5-15 lists frequent cough with sputum; not on the COPD slides; general respiratory distress sign (2-5-5), not on the COPD slides; low saturation is on the asthma slide 2-5-9, not the COPD slides"
+  },
+  {
+   "deck": "dz",
+   "card": {
+    "id": "dz10",
+    "f": "בצקת ריאות: מה הממצאים ב-A, B, C, D, E ובמדדים?",
+    "b": [
+     "A: תקין.",
+     "B: קוצר נשימה, חרחורים.",
+     "C: טכיקרדיה, לעיתים לחץ דם גבוה.",
+     "D: חרדה.",
+     "E: הזעה, קצף ורדרד מהפה.",
+     "מדדים: סטורציה נמוכה."
+    ]
+   },
+   "why": "2-6-28 has shortness of breath and cough with sputum; crackles are not on a slide; tachycardia not on a slide; 2-6-28 says usually high BP; 2-6-28 has confusion/memory impairment, not anxiety; not on a slide; not on a slide"
+  },
+  {
+   "deck": "dz",
+   "card": {
+    "id": "dz11",
+    "f": "דלקת ריאות (Pneumonia): מה הממצאים ב-A, B, C, D, E ובמדדים?",
+    "b": [
+     "A: תקין.",
+     "B: שיעול, קוצר נשימה.",
+     "C: דופק מהיר.",
+     "D: לרוב תקין.",
+     "E: חום, ליחה.",
+     "מדדים: חום, סטורציה נמוכה."
+    ]
+   },
+   "why": "no slide in the repo covers pneumonia; no slide in the repo covers pneumonia; no slide in the repo covers pneumonia"
+  },
+  {
+   "deck": "ck",
+   "card": {
+    "id": "ck1",
+    "f": "איזו אבחנה מתאימה? הזעה + רעד + בלבול",
+    "b": [
+     "היפוגליקמיה"
+    ]
+   },
+   "why": "front not on slides"
+  },
+  {
+   "deck": "ck",
+   "card": {
+    "id": "ck6",
+    "f": "איזו אבחנה מתאימה? מעשן כבד + צפצופים",
+    "b": [
+     "COPD"
+    ]
+   },
+   "why": "front not on slides"
+  },
+  {
+   "deck": "ck",
+   "card": {
+    "id": "ck8",
+    "f": "איזו אבחנה מתאימה? כמה נפגעים באותו מקום",
+    "b": [
+     "הרעלת CO"
+    ]
+   },
+   "why": "2-4-38 says the main clue is the case story, 2-4-37 lists causes (car engine in closed space, faulty heaters); several casualties at one place is not on a slide"
+  },
+  {
+   "deck": "ck",
+   "card": {
+    "id": "ck10",
+    "f": "איזו אבחנה מתאימה? חרחורים + קוצר נשימה בשכיבה",
+    "b": [
+     "בצקת ריאות"
+    ]
+   },
+   "why": "front not on slides"
+  },
+  {
+   "deck": "ck",
+   "card": {
+    "id": "ck11",
+    "f": "איזו אבחנה מתאימה? חום + ליחה + שיעול",
+    "b": [
+     "דלקת ריאות"
+    ]
+   },
+   "why": "no slide in the repo covers pneumonia"
+  },
+  {
+   "deck": "cu",
+   "card": {
+    "id": "cu7",
+    "f": "מה עושים בשטח?",
+    "b": [
+     "טיפול בסיבה (לפי פרוטוקול).",
+     "ניטור מדדים כל הזמן.",
+     "חמצן.",
+     "השכבה עם ראש מורם 30 מעלות.",
+     "פינוי דחוף לבית חולים."
+    ]
+   },
+   "why": "not on a slide; no oxygen instruction on the head-injury slides; no head-up position on any slide; not on the head-injury slides; 3-2-22 makes any ABCD problem urgent for evacuation"
+  },
+  {
+   "deck": "ca",
+   "card": {
+    "id": "ca5",
+    "f": "אי ספיקת לב שמאל, בצקת ריאות: הגדרה, אבחנה מבדלת וטיפול",
+    "b": [
+     "הגדרה: עלייה בנוזלים בנאדיות.",
+     "גורמים: אוטם, בעיות במסתמים, בעיה אלקטרוליטית, טביעה.",
+     "סימנים: טכיפנאה, טכיקרדיה, חיוור, מזיע, קר.",
+     "אבחנה מבדלת: בעבוע, לחץ דם גבוה.",
+     "טיפול: הושבה, חמצן, נט״ן."
+    ]
+   },
+   "why": "not on a slide; 2-6-26: the heart loses its ability to pump oxygen-rich blood to the body; 2-6-26: coronary disease or MI, chronic high BP; valves, electrolytes and drowning are not on a slide; not on 2-6-28; high BP is on 2-6-28; bubbling is not; no treatment on a slide"
+  },
+  {
+   "deck": "ca",
+   "card": {
+    "id": "ca6",
+    "f": "אי ספיקת לב ימין: הגדרה, אבחנה מבדלת וטיפול",
+    "b": [
+     "הגדרה: כשל לבבי ימני.",
+     "סימנים: טכיפנאה.",
+     "אבחנה מבדלת: גודש בורידי הצוואר, בצקות ברגליים.",
+     "טיפול: חמצן אם צריך, נט״ן."
+    ]
+   },
+   "why": "not on a slide; not on the right-heart-failure slide; not on a slide"
+  },
+  {
+   "deck": "rs",
+   "card": {
+    "id": "rs3",
+    "f": "תסחיף ריאתי (PE): הגדרה, אבחנה מבדלת וטיפול",
+    "b": [
+     "הגדרה: קריש בריאה.",
+     "גורמים: טיסה, מרותק למיטה, ניתוחים, גלולות ועישון, שברים בעצמות גדולות, תסחיף מי שפיר, איגון ורידי ברגליים.",
+     "סימנים: טכיפנאה, טכיקרדיה.",
+     "אבחנה מבדלת: כאב חד מקומי פתאומי, קוצר נשימה פתאומי.",
+     "טיפול: הושבה, חמצן, נט״ן."
+    ]
+   },
+   "why": "no slide in the repo covers pulmonary embolism (2-6-26 only mentions lung clots as a cause of right heart failure); not on a slide; not on a slide"
+  },
+  {
+   "deck": "rs",
+   "card": {
+    "id": "rs4",
+    "f": "דלקת ריאות: הגדרה, אבחנה מבדלת וטיפול",
+    "b": [
+     "הגדרה: דלקת בנאדיות.",
+     "גורמים: וירוס, חיידק, פטרייה.",
+     "סימנים: טכיפנאה, טכיקרדיה, שיעול ליחתי.",
+     "אבחנה מבדלת: חום, נראה חולה כמה ימים, כאב בשיעול, צפצופים.",
+     "טיפול: הושבה, חמצן, נט״ן, פינוי."
+    ]
+   },
+   "why": "no slide in the repo covers pneumonia; not on a slide; not on a slide"
+  },
+  {
+   "deck": "btni",
+   "card": {
+    "id": "btni2",
+    "f": "Red Flags בבטן חריפה",
+    "b": [
+     "כאב עז פתאומי (worst of my life).",
+     "נוקשות דופן / בטן קשה כלוח.",
+     "סימן Rebound — כאב עם שחרור.",
+     "חום מעל 38.5°C.",
+     "הקאות דם / צואה שחורה.",
+     "→ פינוי מהיר, NPO, IV, ניטור."
+    ]
+   },
+   "why": "not on a slide; not on a slide; 4-3-24 says a medic may not do diagnostic tests; not on a slide; 4-3-37: lay down and raise legs, high-flow oxygen, consider IV if it does not delay, fast evacuation with monitoring; NPO is not on a slide"
+  },
+  {
+   "deck": "btni",
+   "card": {
+    "id": "btni3",
+    "f": "אפנדיציטיס: סימנים וטיפול",
+    "b": [
+     "כאב מתחיל בטבור → ימין תחתון (McBurney).",
+     "Rebound tenderness.",
+     "חום נמוך, בחילה, אנורקסיה.",
+     "טיפול: נט״ן, NPO, פינוי לניתוח."
+    ]
+   },
+   "why": "slide 4-3-23 says the pain starts in the upper abdomen and moves to the lower right; McBurney is not on a slide; not on a slide; 4-3-24 forbids diagnostic tests by a medic; 4-3-23 has loss of appetite, fever, nausea or vomiting; 'low' fever is not stated; 4-3-22: refer to the ER immediately; ALS and"
+  },
+  {
+   "deck": "btni",
+   "card": {
+    "id": "btni4",
+    "f": "חסימת מעיים: סימנים וטיפול",
+    "b": [
+     "כאב קוליקי גלי.",
+     "הפסקת גזים ויציאות.",
+     "נפיחות בטן + קולות מוגברים.",
+     "טיפול: NPO, IV, NG tube, פינוי."
+    ]
+   },
+   "why": "4-3-26 says severe abdominal pain; colicky/wave-like is not on a slide; swelling is on 4-3-26; increased bowel sounds are not; 4-3-26: urgent evacuation to the ER; NPO, IV and NG tube are not on a slide"
+  },
+  {
+   "deck": "btni",
+   "card": {
+    "id": "btni5",
+    "f": "כיב קיבה מנקב: סימנים וטיפול",
+    "b": [
+     "כאב פתאומי חד כסכין עליון ימין/מרכז.",
+     "גב מכופף, שרירי בטן קשים.",
+     "הלם: דופק מהיר, לחץ נמוך.",
+     "טיפול: NPO, IV, חמצן, פינוי מהיר."
+    ]
+   },
+   "why": "no slide covers a perforated ulcer (4-3-19 is upper GI bleeding); not on a slide (4-3-34: legs drawn to the chest in acute abdomen); not on a slide"
+  },
+  {
+   "deck": "btni",
+   "card": {
+    "id": "btni7",
+    "f": "AAA — מפרצת אבי העורקים",
+    "b": [
+     "כאב גב תחתון + בטן, קרינה לרגל.",
+     "דופק שונה בין ידיים, לחץ דם ירוד.",
+     "מסה פועמת בבטן (לא תמיד).",
+     "טיפול: IV, חמצן, לא נוזלים עודפים, פינוי מהיר."
+    ]
+   },
+   "why": "4-2-7: pain in the abdomen/back, sharp or strong, maybe no pain; radiation to the leg is not on a slide; not on a slide; no treatment on 4-2-7"
+  },
+  {
+   "deck": "iz",
+   "card": {
+    "id": "iz1",
+    "f": "ספסיס: הגדרה וסימנים",
+    "b": [
+     "SIRS + מקור זיהום מאושר.",
+     "חום >38°C או <36°C.",
+     "טכיקרדיה >90, טכיפנאה >20.",
+     "שוק ספטי: לחץ <90 mmHg למרות נוזלים.",
+     "טיפול: חמצן, IV, פינוי מהיר."
+    ]
+   },
+   "why": "SIRS is on no slide; not on a slide; 3-3-15 says fast weak pulse and fast breathing, no numbers; 3-3-15: BP normal or low; 4-7-6 uses SBP under 90 only as an IV condition"
+  },
+  {
+   "deck": "iz",
+   "card": {
+    "id": "iz3",
+    "f": "COVID-19: ציוד מגן אישי נדרש",
+    "b": [
+     "מסכת FFP2/N95 — חובה.",
+     "כפפות כפולות.",
+     "מגן פנים ומשקפי מגן.",
+     "גלימה חד-פעמית.",
+     "הסרה בסדר נכון: כפפות → גלימה → מגן → מסכה."
+    ]
+   },
+   "why": "COVID-19 and FFP2/N95 are on no slide (4-4-7/4-4-8 only: gloves in every treatment, viral filter on the Ambu); not on a slide"
+  },
+  {
+   "deck": "iz",
+   "card": {
+    "id": "iz4",
+    "f": "שחפת: זיהוי ונהלי מגן",
+    "b": [
+     "שיעול >3 שבועות, כיח דמי, ירידה במשקל.",
+     "FFP2/N95 — חובה מוחלטת בחשד.",
+     "בידוד נשימתי — לא מאחורה, חלון פתוח.",
+     "דווח לפי נהלים לאחר הפינוי."
+    ]
+   },
+   "why": "tuberculosis is on no slide; not on a slide"
+  },
+  {
+   "deck": "iz",
+   "card": {
+    "id": "iz5",
+    "f": "עקרונות בידוד בשטח: 3 מסלולים",
+    "b": [
+     "בידוד מגע: כפפות + גלימה, מונע העברה ישירה.",
+     "בידוד טיפות (<1 מ׳): מסכה כירורגית שאנחנו ומטופל.",
+     "בידוד אוויר (>1 מ׳): FFP2/N95, אוורור.",
+     "כלל: מסכה כירורגית על הנפגע תמיד."
+    ]
+   },
+   "why": "no slide gives isolation routes; 4-4-10 only says take extra measures against direct contact; not on a slide; not on a slide (4-4-8: open windows for ventilation); not on a slide"
+  },
+  {
+   "deck": "sp",
+   "card": {
+    "id": "sp2",
+    "f": "ילד: פרמטרים נורמליים שונים",
+    "b": [
+     "נתיב אוויר גדול יחסית לגוף, לשון גדולה.",
+     "נשימה מהירה (תינוק: 40–60/min).",
+     "לחץ דם נמוך = לא מדד טוב להלם.",
+     "דופק מהיר = סימן מוקדם להלם.",
+     "שמור חום — ילדים מאבדים חום מהר."
+    ]
+   },
+   "why": "4-5-21: the airways are smaller and block easily; the tongue is large relative to the mouth; 4-5-17 (PALS 2020): newborn 30-53, 12 months 22-37; 4-5-9 gives 30-80 for under 1 year; 40-60 is on no slide; not on a slide; not on a slide; 4-5-18 says vital signs may look normal until fast deterioration "
+  },
+  {
+   "deck": "sp",
+   "card": {
+    "id": "sp4",
+    "f": "חולה פסיכיאטרי: גישה ובטיחות",
+    "b": [
+     "בטיחות צוות ראשית — הערך סיכון.",
+     "גישה רגועה, שפה פשוטה, ללא שיפוטיות.",
+     "תמיד בדוק: סוכר, חמצן, הלם, CO.",
+     "מחשבות אובדניות — לא להשאיר לבד."
+    ]
+   },
+   "why": "no slide covers the psychiatric patient; not on a slide; not on a slide; 2-4-40 only warns that a casualty who tried to end their life may be violent"
+  },
+  {
+   "deck": "sp",
+   "card": {
+    "id": "sp5",
+    "f": "AEIOU-TIPS: הכרה משתנה",
+    "b": [
+     "A — Alcohol.",
+     "E — Epilepsy.",
+     "I — Insulin (סוכר נמוך/גבוה).",
+     "O — Opiates.",
+     "U — Uremia (כשל כלייתי).",
+     "T — Trauma / I — Infection / P — Psychiatric / S — Stroke."
+    ]
+   },
+   "why": "AEIOU-TIPS is on no slide; not on a slide; not on a slide"
+  },
+  {
+   "deck": "dc",
+   "card": {
+    "id": "dc4",
+    "f": "SBAR: דיווח בטלפון/רדיו",
+    "b": [
+     "S — Situation: מי, מה, מתי.",
+     "B — Background: רקע רפואי.",
+     "A — Assessment: מה אני חושב שקורה.",
+     "R — Recommendation: מה אני מבקש.",
+     "עדכן על כל שינוי מהותי בדרך."
+    ]
+   },
+   "why": "SBAR is on no slide; 2-1-32 only says pass the information clearly and concisely to the team leader; not on a slide"
+  },
+  {
+   "deck": "ba",
+   "card": {
+    "id": "ba1",
+    "f": "בארוטראומה: הגדרה ועיקרון פיזיקלי",
+    "b": [
+     "פגיעה עקב הפרשי לחץ בין חללי גוף לסביבה.",
+     "Boyle: P × V = קבוע — לחץ עולה → נפח קטן.",
+     "מתרחשת בצלילה, טיסה, פיצוץ.",
+     "חללים פגיעים: אוזניים, סינוסים, ריאות."
+    ]
+   },
+   "why": "barotrauma is on no slide in the repo (lesson 26 deck may be the missing deck 4-6); not on a slide in the repo"
+  },
+  {
+   "deck": "ba",
+   "card": {
+    "id": "ba2",
+    "f": "Squeeze — Ear/Face: סימנים וטיפול",
+    "b": [
+     "כאב עז באוזן/פנים בירידה.",
+     "דימום מהאוזן, סחרחורת.",
+     "עצור ירידה / עליה.",
+     "Valsalva (איזון לחץ).",
+     "אל תחדיר דבר לאוזן, פנה לרופא."
+    ]
+   },
+   "why": "not on a slide in the repo; not on a slide in the repo"
+  },
+  {
+   "deck": "ba",
+   "card": {
+    "id": "ba3",
+    "f": "POIS: Pulmonary Over-Inflation Syndrome",
+    "b": [
+     "Pneumothorax — פנוסטורקס, כאב, Hypoxia.",
+     "Mediastinal emphysema — כאב חזה, קול שונה.",
+     "Arterial Gas Embolism — הכי מסוכן: CVA-like.",
+     "טיפול: חמצן 100%, חדר לחץ, שכיבה שטוחה."
+    ]
+   },
+   "why": "not on a slide in the repo; not on a slide in the repo"
+  },
+  {
+   "deck": "ba",
+   "card": {
+    "id": "ba4",
+    "f": "DCS — Decompression Sickness",
+    "b": [
+     "חנקן מתמוסס ברקמות — בועות בעלייה מהירה.",
+     "Type 1 (Bends): כאב פרקים, עייפות.",
+     "Type 2: נוירולוגי, ריאתי, לב — מסכן חיים.",
+     "טיפול: חמצן 100%, חדר לחץ hyperbaric."
+    ]
+   },
+   "why": "not on a slide in the repo; not on a slide in the repo"
+  },
+  {
+   "deck": "iv",
+   "card": {
+    "id": "iv3",
+    "f": "סיבוכי עירוי IV",
+    "b": [
+     "Infiltration: נוזל לרקמה — נפיחות, קרירות.",
+     "Phlebitis: דלקת ורידית — אדמומיות, חום.",
+     "Hematoma: דימום לרקמה — לחץ ישיר.",
+     "Air embolism: רעש לב, ציאנוזיס — מניעה: flush.",
+     "זיהום/אספסיס: טכניקה סטרילית תמיד."
+    ]
+   },
+   "why": "not on a slide; not on a slide; not on a slide; not on a slide (4-7-12 only says flush the set until no bubbles)"
+  },
+  {
+   "deck": "iv",
+   "card": {
+    "id": "iv4",
+    "f": "נוזלים נפוצים ומינונים",
+    "b": [
+     "NS 0.9% — ניטרלי, ברירת מחדל.",
+     "Ringer׳s Lactate — גרוע פחות לריאות.",
+     "D5W — רק לתרופות, לא להחייאה.",
+     "בולוס הלם: 20 מ״ל/ק״ג, חזור לפי תגובה."
+    ]
+   },
+   "why": "4-7-9: crystalloid with sodium, potassium, calcium, meant for acidosis, less used today; not on a slide; 20cc/kg appears only for children in anaphylaxis (2-5-41); 4-7-5 limits adults to 1000 ml and children to 500 ml"
+  },
+  {
+   "deck": "iv",
+   "card": {
+    "id": "iv5",
+    "f": "IO — Intraosseous: מתי ואיך",
+    "b": [
+     "כשלא ניתן לפתוח IV תוך 2 ניסיונות.",
+     "אתרים: Tibia, Humerus, Sternum.",
+     "כואב — נתן Lidocaine 2% IO לפני שטיפה.",
+     "ניתן לתת כל תרופת IV דרך IO.",
+     "הסר ב-24 שעות."
+    ]
+   },
+   "why": "intraosseous access is on no slide; not on a slide; not on a slide"
+  }
+ ]
+}
