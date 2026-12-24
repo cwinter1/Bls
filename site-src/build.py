@@ -35,6 +35,7 @@ head = '''<!DOCTYPE html>
   <div class="tabs" role="tablist">
     <button class="tab" role="tab" id="tab-bls" data-tab="study" aria-selected="true">לימוד</button>
     <button class="tab" role="tab" id="tab-prac" data-tab="practice" aria-selected="false">תרגול ומבחנים</button>
+    <button class="tab" role="tab" id="tab-final" data-tab="final" aria-selected="false">מבחן מסכם</button>
     <button class="tab" role="tab" id="tab-sim" data-tab="sim" aria-selected="false">מעשי: מקרים</button>
     <button class="tab" role="tab" id="tab-info" data-tab="info" aria-selected="false">אינפוגרפיקה</button>
   </div>
