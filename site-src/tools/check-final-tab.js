@@ -28,7 +28,7 @@ console.log('today line:', (root().match(/<div class="bpd[^"]*today[^"]*"><b>[^<
 click({b:'topic',tid:'i'});ok(/החייאה|מבוא/.test(root()),'topic opens');
 click({b:'home'});ok(/מבחנים מסכמים/.test(root()),'back to final home');
 // practice tab has no plan
-location.hash='#practice';hashH.forEach(f=>f());ok(!/תוכנית עד 13.01/.test(root())&&/תרגול לפי פרק/.test(root()),'practice without plan');
+location.hash='#practice';hashH.forEach(f=>f());ok(/תוכנית עד 13.01/.test(root())&&/פרקים 4 ו-5/.test(root())&&/עוד לא נראו במבחן/.test(root()),'old #practice opens the final tab with the extra mocks');ok(!html.includes('id="tab-prac"'),'no practice tab');
 location.hash='#final';hashH.forEach(f=>f());ok(/תוכנית עד 13.01/.test(root()),'final again');
 // mark the day done
 click({b:'plandone',d:today});ok(/לבטל סימון/.test(root()),'mark day');
