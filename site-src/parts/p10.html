@@ -13,7 +13,7 @@
   function dayRec() { if (!B.days) B.days = {}; var k = todayKey(); if (!B.days[k]) B.days[k] = {}; return B.days[k]; }
   function todayCard() {
     var d = (B.days && B.days[todayKey()]) || {};
-    return '<div class="card bcard"><h2>היום</h2><div class="today-chips"><span class="' + (d.studied ? 'on' : '') + '">' + (d.studied ? '✓ ' : '') + 'נושא נלמד</span><span class="' + (d.cards ? 'on' : '') + '">' + (d.cards ? '✓ ' : '') + 'סבב כרטיסיות</span><span class="' + ((d.q || 0) >= 10 ? 'on' : '') + '">' + (d.q || 0) + ' שאלות</span></div></div>';
+    return '<div class="card bcard"><h2>היום</h2><div class="today-chips"><span class="' + (d.studied ? 'on' : '') + '">' + (d.studied ? '✓ ' : '') + 'נושא נלמד</span><span class="' + (d.cards ? 'on' : '') + '">' + (d.cards ? '✓ ' : '') + 'סבב כרטיסיות</span><span class="' + (d.daily ? 'on' : '') + '">' + (d.daily ? '✓ ' : '') + 'מבחן יומי</span><span class="' + ((d.q || 0) >= 10 ? 'on' : '') + '">' + (d.q || 0) + ' שאלות</span></div></div>';
   }
   /* ---------- BLS study tab (Hebrew): present, understand, test ---------- */
   var BD = window.BLS_DATA || { exam: '2027-01-13', topics: [] };
@@ -26,7 +26,10 @@
   var PASS = 0.8;
   KINDS.partb = { n: 30, title: 'מבחן חלק ב' }; /* 30 questions per attempt, drawn from a fixed 120-question base (60 from chapter 4, 60 from chapter 5), least-used first */
   KINDS.all = { n: 50, title: 'מבחן מסכם: כל החומר' }; /* final exam 13.01: 10 questions from each of chapters 1-5 */
-  KINDS.mistakes = { n: 28, title: 'מבחן טעויות' }; /* only questions answered wrong before; not counted as 'seen' for the other exams */
+  KINDS.mistakes = { n: 28, title: 'מבחן טעויות' };
+  KINDS.daily = { n: 30, title: 'מבחן יומי: כל הפרקים' }; /* every day from 26.12: 30 questions from all 5 chapters mixed, unseen first, answer + explanation + slide after each question */
+  var DAILY_PASS = 0.85; /* the day counts as done once a daily test reaches 85% */
+  function passOf(k) { return k === 'daily' ? DAILY_PASS : PASS; } /* only questions answered wrong before; not counted as 'seen' for the other exams */
   var B = { topics: {} };
   var bs = { screen: 'home' };
   var bDirty = false, bTimer = null;
@@ -141,7 +144,8 @@
   }
   function planDay(p, today) {
     var done = !!planDone()[p.d], tids = p.tids.split('').filter(function (id) { return topicOf(id); });
-    var h = '<div class="bpd' + (p.d === today ? ' today' : '') + (done ? ' done' : '') + '"><b>' + (done ? '✓ ' : '') + fmtDate(p.d) + ' · ' + esc(p.t) + '</b><div class="bpa">';
+    var dd = (B.days && B.days[p.d]) || {};
+    var h = '<div class="bpd' + (p.d === today ? ' today' : '') + (done ? ' done' : '') + '"><b>' + (done ? '✓ ' : '') + fmtDate(p.d) + ' · ' + esc(p.t) + (dd.daily ? ' · ✓ מבחן יומי' : '') + '</b><div class="bpa">';
     if (p.m || p.q || p.n) h += '<p class="bsub" style="flex-basis:100%;margin:0">' + [p.m ? 'כ-' + p.m + ' דקות' : '', p.q || '', p.n || ''].filter(function (x) { return x; }).map(esc).join(' · ') + '</p>';
     tids.forEach(function (id) { h += '<button type="button" data-b="topic" data-tid="' + id + '">' + esc(topicOf(id).title) + '</button>'; });
     p.a.forEach(function (x) { h += planBtn(x); });
@@ -167,7 +171,7 @@
     var h = '<div class="card bcard">';
     if (l1 >= 0) h += '<div class="bbig">' + (l1 === 0 ? 'מבחן פרק ב היום' : 'עוד ' + l1 + ' ימים למבחן פרק ב') + '</div><div class="bsub">28.10.2026</div>';
     h += '<div class="bbig">' + head + '</div><div class="bsub">13.01.2027, כל החומר: פרקים 1 עד 5. מבחן חלק ב (30.12) נמצא בלשונית מבחן חלק ב.</div></div>';
-    if (area === 'final') return h + planCard() + finalHome();
+    if (area === 'final') return h + dailyCard() + planCard() + finalHome();
     h += todayCard();
     h += fcCard();
     h += '<div class="card bcard"><h2>נושאים</h2><div class="blist">';
@@ -242,7 +246,7 @@
   function bQuestion() {
     if (bs.qi >= bs.queue.length) return bResult();
     var q = bs.queue[bs.qi];
-    var h = '<p class="bprog">שאלה ' + (bs.qi + 1) + ' מתוך ' + bs.queue.length + '</p><p class="bq">' + esc(q.q) + '</p>';
+    var h = '<p class="bprog">שאלה ' + (bs.qi + 1) + ' מתוך ' + bs.queue.length + (bs.mode === 'daily' ? ' · פרק ' + chOf(q) + ' · ' + bs.score + ' נכונות עד עכשיו' : '') + '</p><p class="bq">' + esc(q.q) + '</p>';
     if (q.t === 'multi') h += '<p class="bhint">סמן את כל התשובות הנכונות. עבור על כל אפשרות לפני הבדיקה.</p>';
     h += '<div class="bopts">';
     bs.order.forEach(function (idx) {
@@ -269,15 +273,16 @@
     var h = '<div class="bbig">' + s + ' מתוך ' + n + '</div>';
     if (bs.mode === 'round') h += '<p class="bfb ' + (p >= PASS * 100 ? 'ok' : 'bad') + '">' + (p >= PASS * 100 ? 'עברת. 80% ומעלה.' : 'עוד לא. צריך 80%. עבור על ההסברים ונסה שוב.') + '</p>';
     else if (bs.mode === 'exam') h += examReview();
+    else if (bs.mode === 'daily') h += dailyResult();
     else if (bs.mode === 'item') h += '<p class="bsub">הפריט סומן כנלמד. שאלות שטעית בהן יחזרו ב"חזרה על טעויות".</p>';
     else h += '<p class="bsub">שאלות שענית נכון הוסרו מרשימת הטעויות.</p>';
-    h += '<button type="button" class="bprimary" data-b="' + (bs.mode === 'review' || bs.mode === 'exam' ? 'home' : 'topic') + '" data-tid="' + (bs.tid || '') + '">חזרה</button>';
+    h += '<button type="button" class="bprimary" data-b="' + (bs.mode === 'review' || bs.mode === 'exam' || bs.mode === 'daily' ? 'home' : 'topic') + '" data-tid="' + (bs.tid || '') + '">חזרה</button>';
     return h;
   }
   function renderBls() {
     var el = $('bls-root');
     if (!el) return;
-    var h = bs.screen === 'fc' ? fcHome() : bs.screen === 'fcplay' ? fcPlayWrap() : bs.screen === 'topic' ? bTopic() : bs.screen === 'item' ? bItem() : bs.screen === 'play' ? '<button type="button" class="bback" data-b="' + (bs.mode === 'review' || bs.mode === 'exam' ? 'home' : 'topic') + '" data-tid="' + (bs.tid || '') + '">יציאה</button><div class="card bcard">' + bQuestion() + '</div><button type="button" class="bsec" data-b="' + (bs.mode === 'review' || bs.mode === 'exam' ? 'home' : 'topic') + '" data-tid="' + (bs.tid || '') + '">יציאה</button>' : bHome();
+    var h = bs.screen === 'fc' ? fcHome() : bs.screen === 'fcplay' ? fcPlayWrap() : bs.screen === 'topic' ? bTopic() : bs.screen === 'item' ? bItem() : bs.screen === 'play' ? '<button type="button" class="bback" data-b="' + (bs.mode === 'review' || bs.mode === 'exam' || bs.mode === 'daily' ? 'home' : 'topic') + '" data-tid="' + (bs.tid || '') + '">יציאה</button><div class="card bcard">' + bQuestion() + '</div><button type="button" class="bsec" data-b="' + (bs.mode === 'review' || bs.mode === 'exam' || bs.mode === 'daily' ? 'home' : 'topic') + '" data-tid="' + (bs.tid || '') + '">יציאה</button>' : bHome();
     el.innerHTML = h;
   }
   function startQueue(queue, mode, tid, screen) {
@@ -357,6 +362,82 @@
     if (kind === 'final45') { return shuffle(sampleMix(chPool(4), n / 2).concat(sampleMix(chPool(5), n / 2))); }
     return sampleMix(chPool(parseInt(kind.charAt(2), 10)), n);
   }
+  /* ---------- daily mixed test (from 26.12): 30 questions from all 5 chapters every day, to see which chapters need work first ---------- */
+  function chOf(q) { var t = topicOf(q.id.charAt(0)); return t ? t.ch : 0; }
+  /* questions per chapter: at least 4 from each, the rest by chapter size in the bank (largest remainder) */
+  function dailySplit() {
+    var N = KINDS.daily.n, MIN = 4, size = {}, tot = 0, out = {}, rem = [], used = 0;
+    [1, 2, 3, 4, 5].forEach(function (ch) { size[ch] = chPool(ch).length; tot += size[ch]; });
+    var left = N - 5 * MIN;
+    [1, 2, 3, 4, 5].forEach(function (ch) { var x = left * size[ch] / tot, f = Math.floor(x); out[ch] = MIN + f; used += out[ch]; rem.push([x - f, ch]); });
+    rem.sort(function (a, b) { return b[0] - a[0]; });
+    for (var i = 0; used < N; i++, used++) out[rem[i % 5][1]]++;
+    return out;
+  }
+  function buildDaily() {
+    var sp = dailySplit(), out = [];
+    [1, 2, 3, 4, 5].forEach(function (ch) { out = out.concat(sampleMix(chPool(ch), sp[ch])); });
+    return shuffle(out);
+  }
+  function dailyRuns() { return (B.exams || []).filter(function (e) { return e.k === 'daily' && e.c; }); }
+  function pct(s, n) { return n ? Math.round(s / n * 100) : 0; }
+  /* per chapter: the last 7 days of daily tests (or the last 3 tests if none that recent), all tests, and the trend */
+  function dailyChStats() {
+    var runs = dailyRuns(), cut = keyOf(new Date(dateOf(todayKey()).getTime() - 6 * 86400000)), out = [];
+    var avg = function (a) { return a.reduce(function (x, y) { return x + y; }, 0) / a.length; };
+    [1, 2, 3, 4, 5].forEach(function (ch) {
+      var pts = runs.filter(function (e) { return e.c[ch] && e.c[ch][1]; }).map(function (e) { return { d: e.d, s: e.c[ch][0], n: e.c[ch][1] }; });
+      if (!pts.length) { out.push({ ch: ch, none: true }); return; }
+      var rec = pts.filter(function (x) { return x.d >= cut; });
+      if (!rec.length) rec = pts.slice(-3);
+      var sum = function (a, k) { return a.reduce(function (x, y) { return x + y[k]; }, 0); };
+      var ps = pts.map(function (x) { return pct(x.s, x.n); }), m = Math.min(3, Math.floor(ps.length / 2));
+      out.push({ ch: ch, p: pct(sum(rec, 's'), sum(rec, 'n')), rs: sum(rec, 's'), rn: sum(rec, 'n'), all: pct(sum(pts, 's'), sum(pts, 'n')), last: ps[ps.length - 1], d: m ? Math.round(avg(ps.slice(-m)) - avg(ps.slice(0, m))) : null, bars: ps.slice(-10) });
+    });
+    return out.sort(function (a, b) { if (a.none || b.none) return (a.none ? 1 : 0) - (b.none ? 1 : 0) || a.ch - b.ch; return a.p - b.p || a.ch - b.ch; });
+  }
+  function dailyStreak() {
+    var n = 0, k = todayKey(), days = B.days || {};
+    if (!(days[k] && days[k].daily)) k = keyOf(new Date(dateOf(k).getTime() - 86400000));
+    while (days[k] && days[k].daily) { n++; k = keyOf(new Date(dateOf(k).getTime() - 86400000)); }
+    return n;
+  }
+  function dailyCard() {
+    var today = todayKey(), td = dailyRuns().filter(function (e) { return e.d === today; });
+    var passed = !!(B.days && B.days[today] && B.days[today].daily), best = td.length ? Math.max.apply(null, td.map(function (e) { return pct(e.s, e.n); })) : null;
+    var sp = dailySplit(), sm = seenMap(), tot = 0, unseen = 0, streak = dailyStreak();
+    [1, 2, 3, 4, 5].forEach(function (ch) { chPool(ch).forEach(function (q) { tot++; if (!sm[q.id]) unseen++; }); });
+    var h = '<div class="card bcard"><h2>מבחן יומי: כל 5 הפרקים</h2>';
+    if (passed) h += '<p class="bfb ok">✓ עברת היום (' + best + '%). היום נחשב בוצע.</p>';
+    else if (td.length) h += '<p class="bfb bad">היום: ' + best + '%. צריך ' + Math.round(DAILY_PASS * 100) + '%. אפשר שוב, עם שאלות אחרות.</p>';
+    else h += '<p class="bsub"><b>עוד לא נעשה היום.</b></p>';
+    h += '<p class="bsub">' + KINDS.daily.n + ' שאלות מעורבות מכל הפרקים (' + [1, 2, 3, 4, 5].map(function (ch) { return 'פרק ' + ch + ': ' + sp[ch]; }).join(', ') + '). קודם שאלות שעוד לא ראית. אחרי כל שאלה: נכון או לא, ההסבר והשקף. עוברים ב-' + Math.round(DAILY_PASS * 100) + '%. שאלה שטעית בה עוברת למבחן הטעויות.</p>';
+    h += '<p class="bsub">' + unseen + ' מתוך ' + tot + ' שאלות עוד לא נראו' + (streak ? ' · רצף של ' + streak + (streak === 1 ? ' יום' : ' ימים') + ' שעברת' : '') + '</p>';
+    h += '<button type="button" class="bprimary" data-b="daily">' + (passed ? 'עוד מבחן יומי' : 'למבחן של היום') + '</button>';
+    var st = dailyChStats();
+    if (!st[0].none) {
+      h += '<h3 class="bchh">איפה להשתפר קודם</h3><p class="bsub">אחוז התשובות הנכונות בכל פרק במבחנים היומיים של 7 הימים האחרונים, החלש ראשון. השינוי משווה את המבחנים האחרונים לראשונים.</p>';
+      st.forEach(function (x, i) {
+        if (x.none) { h += '<div class="bprg"><div class="bprgh"><b>פרק ' + x.ch + '</b></div><small>עוד אין תוצאות</small></div>'; return; }
+        h += '<div class="bprg"><div class="bprgh"><b>פרק ' + x.ch + (i === 0 && x.p < DAILY_PASS * 100 ? ' · לחזק קודם' : '') + '</b>' + (x.d == null ? '' : '<em class="' + (x.d > 0 ? 'up' : x.d < 0 ? 'down' : '') + '">' + (x.d > 0 ? '▲ +' : x.d < 0 ? '▼ ' : '▬ ') + x.d + ' נק׳</em>') + '</div><small>' + x.p + '% ב-7 ימים (' + x.rs + ' מתוך ' + x.rn + ') · מבחן אחרון ' + x.last + '% · מההתחלה ' + x.all + '%</small><div class="bbars">' +
+          x.bars.map(function (v) { return '<i class="' + (v >= DAILY_PASS * 100 ? 'ok' : 'bad') + '" style="height:' + Math.max(4, Math.round(v * 0.5)) + 'px" title="' + v + '%"></i>'; }).join('') + '</div></div>';
+      });
+    }
+    return h + '</div>';
+  }
+  function dailyResult() {
+    var n = bs.queue.length, p = pct(bs.score, n), ok = p >= DAILY_PASS * 100;
+    var h = '<p class="bfb ' + (ok ? 'ok' : 'bad') + '">' + p + '%. ' + (ok ? 'עברת. היום נחשב בוצע.' : 'עוד לא. צריך ' + Math.round(DAILY_PASS * 100) + '%. אפשר מבחן יומי נוסף היום, עם שאלות אחרות.') + '</p>';
+    var chs = Object.keys(bs.res).map(function (c) { return { c: c, s: bs.res[c][0], n: bs.res[c][1] }; }).sort(function (a, b) { return a.s / a.n - b.s / b.n || a.c - b.c; });
+    h += '<h2>לפי פרק, החלש ראשון</h2>' + chs.map(function (x) { var q = pct(x.s, x.n); return '<p class="bexp"><b>פרק ' + x.c + ':</b> ' + x.s + ' מתוך ' + x.n + ' (' + q + '%)' + (q < DAILY_PASS * 100 ? ' · לחזור על הפרק' : '') + '</p>'; }).join('');
+    if (!ok) h += '<button type="button" class="bsec" data-b="daily">מבחן יומי נוסף</button>';
+    if (!bs.wrong.length) return h + '<p class="bsub">כל התשובות נכונות.</p>';
+    h += '<h2>טעויות לחזרה (' + bs.wrong.length + ')</h2>';
+    bs.wrong.forEach(function (w) {
+      h += '<div class="brev"><p class="bq">' + esc(w.q.q) + '</p><p class="bexp"><b>התשובה הנכונה:</b> ' + w.q.a.map(function (i) { return esc(w.q.o[i]); }).join(' | ') + '</p><p class="bexp">' + esc(w.q.e) + '</p>' + srcLine(w.q) + '</div>';
+    });
+    return h;
+  }
   function unseenCount(ch) { var sm = seenMap(); return chPool(ch).filter(function (q) { return !sm[q.id]; }).length; }
   function hhmm() { var d = new Date(); return pad(d.getHours()) + ':' + pad(d.getMinutes()); }
   function fmtDate(k) { var p = k.split('-'); return p[2] + '.' + p[1]; }
@@ -372,7 +453,8 @@
       h += '<h3 class="battd">' + fmtDate(d) + (d === todayKey() ? ' (היום)' : '') + ' · ' + list.length + (list.length === 1 ? ' מבחן' : ' מבחנים') + '</h3><div class="battl">';
       list.forEach(function (x) {
         var e = x.e, p = Math.round(e.s / e.n * 100), nm = (KINDS[e.k] || { title: e.k }).title;
-        h += '<div class="batt ' + (p >= PASS * 100 ? 'ok' : 'bad') + '"><span class="battt">' + (e.t || '') + '</span><b>' + nm + '</b><span>' + e.s + ' מתוך ' + e.n + '</span><strong>' + p + '%</strong><em>' + (p >= PASS * 100 ? 'עבר' : 'לא עבר') + '</em></div>';
+        var pm = passOf(e.k) * 100;
+        h += '<div class="batt ' + (p >= pm ? 'ok' : 'bad') + '"><span class="battt">' + (e.t || '') + '</span><b>' + nm + '</b><span>' + e.s + ' מתוך ' + e.n + '</span><strong>' + p + '%</strong><em>' + (p >= pm ? 'עבר' : 'לא עבר') + '</em></div>';
       });
       h += '</div>';
     });
@@ -389,7 +471,7 @@
       var a = kinds[k], m = Math.min(3, Math.floor(a.length / 2));
       var d = Math.round(avg(a.slice(-m)) - avg(a.slice(0, m)));
       h += '<div class="bprg"><div class="bprgh"><b>' + (KINDS[k] || { title: k }).title + '</b><em class="' + (d > 0 ? 'up' : d < 0 ? 'down' : '') + '">' + (d > 0 ? '▲ +' : d < 0 ? '▼ ' : '▬ ') + d + ' נק׳</em></div><small>' + a.length + ' ניסיונות · ראשון ' + a[0] + '% · אחרון ' + a[a.length - 1] + '% · מיטבי ' + Math.max.apply(null, a) + '%</small><div class="bbars">' +
-        a.slice(-12).map(function (v) { return '<i class="' + (v >= PASS * 100 ? 'ok' : 'bad') + '" style="height:' + Math.max(4, Math.round(v * 0.5)) + 'px" title="' + v + '%"></i>'; }).join('') + '</div></div>';
+        a.slice(-12).map(function (v) { return '<i class="' + (v >= passOf(k) * 100 ? 'ok' : 'bad') + '" style="height:' + Math.max(4, Math.round(v * 0.5)) + 'px" title="' + v + '%"></i>'; }).join('') + '</div></div>';
     });
     return h + '</div>';
   }
@@ -404,7 +486,7 @@
   }
   function examReview() {
     var n = bs.queue.length, p = Math.round(bs.score / n * 100);
-    var h = '<p class="bfb ' + (p >= 80 ? 'ok' : 'bad') + '">' + p + '%</p>';
+    var h = '<p class="bfb ' + (p >= passOf(bs.examKind) * 100 ? 'ok' : 'bad') + '">' + p + '%</p>';
     if (!bs.wrong.length) return h + '<p class="bsub">כל התשובות נכונות.</p>';
     h += '<h2>תשובות שגויות (' + bs.wrong.length + ')</h2>';
     bs.wrong.forEach(function (w) {
@@ -421,6 +503,7 @@
     var topicId = q.id.charAt(0), o = tp(topicId), at = o.missed.indexOf(q.id);
     if (bs.lastOk && at >= 0) o.missed.splice(at, 1);
     if (!bs.lastOk && at < 0) o.missed.push(q.id);
+    if (bs.mode === 'daily') { var c = chOf(q), r = bs.res[c] = bs.res[c] || [0, 0]; r[1]++; if (bs.lastOk) r[0]++; else bs.wrong.push({ q: q, picks: bs.picks.slice() }); }
     dayRec().q = (dayRec().q || 0) + 1;
     touchB();
   }
@@ -429,6 +512,7 @@
     
     if (bs.mode === 'item') { tp(bs.tid).done[bs.iid] = true; }
     if (bs.mode === 'exam') { B.exams = B.exams || []; B.exams.push({ d: todayKey(), t: hhmm(), k: bs.examKind, s: bs.score, n: n, q: bs.queue.map(function (q) { return q.id; }) }); }
+    if (bs.mode === 'daily') { B.exams = B.exams || []; B.exams.push({ d: todayKey(), t: hhmm(), k: 'daily', s: bs.score, n: n, q: bs.queue.map(function (q) { return q.id; }), c: bs.res }); if (p >= DAILY_PASS * 100) dayRec().daily = true; }
     if (bs.mode === 'round') { var o = tp(bs.tid); o.tries = (o.tries || 0) + 1; if (o.best == null || p > o.best) o.best = p; }
     markStudied(); touchB();
   }
@@ -469,6 +553,7 @@
     else if (a === 'next') { bs.step++; if (bs.step === 2) { var tt = topicOf(bs.tid), it = itemOf(tt, bs.iid); startQueue(it.qs.slice(), 'item', bs.tid, 'item'); } }
     else if (a === 'prev') { if (bs.step > 0) bs.step--; else bs = { screen: 'topic', tid: bs.tid }; }
     else if (a === 'exam' && t.dataset.kind === 'mistakes' && !missedQs().length) { /* nothing to retest */ }
+    else if (a === 'daily') { startQueue(buildDaily(), 'daily', '', 'play'); bs.examKind = 'daily'; bs.wrong = []; bs.res = {}; }
     else if (a === 'exam') { startQueue(buildExam(t.dataset.kind), 'exam', '', 'play'); bs.examKind = t.dataset.kind; bs.wrong = []; }
     else if (a === 'examnext' && bs.picks.length) {
       gradeExam(); bs.qi++; bs.picks = [];
