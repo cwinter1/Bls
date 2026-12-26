@@ -25,7 +25,7 @@ ok(root().indexOf('מבחן יומי: כל 5 הפרקים')<root().indexOf('תו
 // run a test: answer right except `wrongN` questions; returns the ids asked
 function run(wrongN){
   click({b:'daily'});
-  const ids=[];const per={};
+  const ids=[];const per={};let left=wrongN;
   for(let k=0;k<30;k++){
     const r=root();
     ok(r.includes('שאלה '+(k+1)+' מתוך 30'),'question '+(k+1)+' shown');
@@ -33,13 +33,15 @@ function run(wrongN){
     if(!q){bad.push('question not in bank');return ids}
     ok(r.includes('· פרק '+chOf[q.id]),'chapter on question');
     ids.push(q.id);per[chOf[q.id]]=(per[chOf[q.id]]||0)+1;
-    const wrong=k<wrongN;
+    const canMiss=q.o.some((_,i)=>!q.a.includes(i));const wrong=canMiss&&left>0;if(wrong)left--;
     let picks=q.a.slice();
     if(wrong){const o=q.o.map((_,i)=>i).find(i=>!q.a.includes(i));picks=[o]}
     if(q.t==='multi'){picks.forEach(i=>click({b:'pick',i:String(i)}));click({b:'check'})}else click({b:'pick',i:String(picks[0])});
     const f=root();
     ok(f.includes(wrong?'לא נכון.':'נכון.'),'right/wrong shown');
     ok(f.includes('<p class="bexp">'+esc(q.e)+'</p>'),'explanation shown');
+    if(wrong){ok(f.includes('<b>התשובה שלך:</b> '+esc(q.o[picks[0]]))&&f.includes('<b>התשובה הנכונה:</b> '+q.a.map(i=>esc(q.o[i])).join(' | ')),'wrong: your answer and the right one shown');ok(f.includes('class="bopt bad sel"'),'wrong pick marked')}
+    else ok(!f.includes('התשובה שלך:'),'right: no pick line');
     ok(/data-sl="[^"]+">הצג שק/.test(f),'slide button shown');
     click({b:'nextq'});
   }
@@ -48,6 +50,7 @@ function run(wrongN){
 }
 const a=run(8);
 ok(JSON.stringify(a.per)===JSON.stringify({1:5,2:6,3:6,4:6,5:7}),'split 5/6/6/6/7 got '+JSON.stringify(a.per));
+ok((root().match(/<b>התשובה שלך:<\/b>/g)||[]).length===8,'result list shows your 8 wrong answers');
 ok(/73%\. עוד לא/.test(root())&&/לפי פרק, החלש ראשון/.test(root())&&/טעויות לחזרה \(8\)/.test(root())&&/data-b="daily">מבחן יומי נוסף/.test(root()),'fail result with chapters and mistakes');
 click({b:'home'});
 ok(/היום: 73%\. צריך 85%/.test(root())&&/איפה להשתפר קודם/.test(root()),'card shows today attempt and chapter table');
