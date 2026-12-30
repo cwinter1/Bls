@@ -26,15 +26,15 @@ setTimeout(()=>{setTimeout(()=>{
   ok(S.seen.a1a&&S.seen.b1a===2,'merge seen');ok(S.exams.length===2,'merge exams');ok(S.best.exam===90,'merge best');
   ok(/נשמרת ב-BLS Study/.test(view.innerHTML),'save line db');
   // plan -> checklist -> done -> back to plan, with a done mark
-  click('plan');ok(/תוכנית 10 ימים/.test(view.innerHTML),'plan');
+  click('plan');ok(/תוכנית לימוד/.test(view.innerHTML),'plan');
   click('check','patient');ok(/סיימתי/.test(view.innerHTML),'check done button');
-  click('checkdone');ok(/תוכנית 10 ימים/.test(view.innerHTML),'back to plan after done');
+  click('checkdone');ok(/תוכנית לימוד/.test(view.innerHTML),'back to plan after done');
   const d=new Date(),day=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
   ok(((JSON.parse(local['bls-partb']).done||{})[day]||{})['check:patient'],'done mark saved');
   // quiz from plan, finish, back returns to plan
   click('quiz',[...view.innerHTML.matchAll(/data-pb="quiz" data-id="([^"]+)"/g)].map(x=>x[1])[0]||'resp');
   let k=0;while(/data-pb="pick"/.test(view.innerHTML)&&k<20){click('pick','0');click('next');k++}
-  click('back');ok(/תוכנית 10 ימים/.test(view.innerHTML),'back to plan after quiz');
+  click('back');ok(/תוכנית לימוד/.test(view.innerHTML),'back to plan after quiz');
   click('back');ok(/<h2>סט יומי מעורב<\/h2>/.test(view.innerHTML)&&/ההתקדמות שלי/.test(view.innerHTML),'back to home');
   ok(!/undefined|NaN|\[object Object\]/.test(view.innerHTML),'no undefined');
   setTimeout(()=>{ok(stored['settings/partb'].done&&stored['settings/partb'].done[day],'database has today');

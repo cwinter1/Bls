@@ -389,7 +389,18 @@
   "pb-tr4": "מצגת 2-5, שקף 25",
   "pb-tr5": "מצגת 4-5, שקף 9",
   "pb-tr6": "מצגת 4-5, שקף 9",
-  "pb-tr7": "מצגת 4-5, שקף 17"
+  "pb-tr7": "מצגת 4-5, שקף 17",
+  "pb-tp0": "מצגת 2-5, שקף 25",
+  "pb-tp1": "מצגת 2-5, שקף 25",
+  "pb-tp2": "מצגת 2-5, שקף 25",
+  "pb-tp3": "מצגת 2-5, שקפים 25-26",
+  "pb-tp4": "מצגת 2-6, שקפים 18-19",
+  "pb-tp5": "מצגת 4-2, שקף 7",
+  "pb-tp6": "מצגת 3-2, שקף 19",
+  "pb-tp7": "מצגת 3-6, שקף 13",
+  "pb-tp8": "מצגת 3-4, שקפים 17-18",
+  "pb-tp9": "מצגת 2-4, שקפים 36, 38, 40; מצגת 2-1, שקף 14",
+  "pb-tp10": "מצגת 2-4, שקפים 17, 23"
  },
  "trace": {
   "B1a": {
@@ -3471,6 +3482,100 @@
   "pb-tr7": {
    "status": "slide",
    "note": "trend question, 22.12, checked against the slide pictures"
+  },
+  "pb-tp0": {
+   "status": "slide",
+   "deck": "2-5",
+   "slides": [
+    25
+   ],
+   "quote": "חשיפה אפשרי"
+  },
+  "pb-tp1": {
+   "status": "slide",
+   "deck": "2-5",
+   "slides": [
+    25
+   ],
+   "quote": "חשיפה אפשרי"
+  },
+  "pb-tp2": {
+   "status": "slide",
+   "deck": "2-5",
+   "slides": [
+    25
+   ],
+   "quote": "חשיפה אפשרי"
+  },
+  "pb-tp3": {
+   "status": "slide",
+   "deck": "2-5",
+   "slides": [
+    25,
+    26
+   ],
+   "quote": "טיפול סימפטומטי"
+  },
+  "pb-tp4": {
+   "status": "slide",
+   "deck": "2-6",
+   "slides": [
+    18,
+    19
+   ],
+   "quote": "אוטם שקט"
+  },
+  "pb-tp5": {
+   "status": "slide",
+   "deck": "4-2",
+   "slides": [
+    7
+   ],
+   "quote": "ללא כאב כלל"
+  },
+  "pb-tp6": {
+   "status": "slide",
+   "deck": "3-2",
+   "slides": [
+    19
+   ],
+   "quote": "מעורפל"
+  },
+  "pb-tp7": {
+   "status": "slide",
+   "deck": "3-6",
+   "slides": [
+    13
+   ],
+   "quote": "אינדקציה יחידה"
+  },
+  "pb-tp8": {
+   "status": "slide",
+   "deck": "3-4",
+   "slides": [
+    17,
+    18
+   ],
+   "quote": "סימנים מאוחרים"
+  },
+  "pb-tp9": {
+   "status": "slide",
+   "deck": "2-4",
+   "slides": [
+    36,
+    38,
+    40
+   ],
+   "quote": "נחשב כסימן"
+  },
+  "pb-tp10": {
+   "status": "slide",
+   "deck": "2-4",
+   "slides": [
+    17,
+    23
+   ],
+   "quote": "שיכור"
   }
  }
 }
